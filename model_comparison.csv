@@ -1,0 +1,5 @@
+model,AIC,BIC,log_likelihood,n_params
+M0 Null,3411.1,3423.7,-1702.5,3
+M1 Species+Period,2935.3,3010.7,-1449.7,18
+M2 Weather+Species,2996.9,3068.0,-1481.4,17
+M3 Weather+Species+LGA,2993.0,3072.5,-1477.5,19

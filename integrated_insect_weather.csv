@@ -1,0 +1,487 @@
+species,lga,location,period,mean,sem,total_reported,total_calculated,flag,period_index,day_start,day_end,days_in_block,mean_temp_c,mean_humidity_pct,total_rainfall_mm,rainy_days,max_daily_rainfall_mm,wet_day_fraction
+Musca domestica,Owerri Municipal,Umezuruike Street,Apr/May,8,2.0,80,80,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Musca domestica,Owerri Municipal,Umezuruike Street,Jun/Jul,9,1.0,80,80,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Musca domestica,Owerri Municipal,Umezuruike Street,Aug/Sep,12,2.0,80,80,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Musca domestica,Owerri Municipal,Umezuruike Street,Oct/Nov,12,1.0,80,80,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Musca domestica,Owerri Municipal,Umezuruike Street,Dec/Jan,20,1.0,80,80,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Musca domestica,Owerri Municipal,Umezuruike Street,Feb/Mar,19,2.0,80,80,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Musca domestica,Owerri Municipal,Lagos Street,Apr/May,15,1.0,130,130,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Musca domestica,Owerri Municipal,Lagos Street,Jun/Jul,15,2.0,130,130,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Musca domestica,Owerri Municipal,Lagos Street,Aug/Sep,18,1.0,130,130,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Musca domestica,Owerri Municipal,Lagos Street,Oct/Nov,23,2.0,130,130,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Musca domestica,Owerri Municipal,Lagos Street,Dec/Jan,27,3.0,130,130,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Musca domestica,Owerri Municipal,Lagos Street,Feb/Mar,32,3.0,130,130,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Musca domestica,Owerri Municipal,Alvan Shell Camp,Apr/May,7,0.0,61,61,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Musca domestica,Owerri Municipal,Alvan Shell Camp,Jun/Jul,6,0.0,61,61,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Musca domestica,Owerri Municipal,Alvan Shell Camp,Aug/Sep,10,1.0,61,61,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Musca domestica,Owerri Municipal,Alvan Shell Camp,Oct/Nov,13,1.0,61,61,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Musca domestica,Owerri Municipal,Alvan Shell Camp,Dec/Jan,11,1.0,61,61,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Musca domestica,Owerri Municipal,Alvan Shell Camp,Feb/Mar,14,2.0,61,61,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Musca domestica,Owerri West,Avu,Apr/May,16,2.0,101,101,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Musca domestica,Owerri West,Avu,Jun/Jul,12,1.0,101,101,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Musca domestica,Owerri West,Avu,Aug/Sep,15,1.0,101,101,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Musca domestica,Owerri West,Avu,Oct/Nov,19,1.0,101,101,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Musca domestica,Owerri West,Avu,Dec/Jan,19,2.0,101,101,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Musca domestica,Owerri West,Avu,Feb/Mar,20,3.0,101,101,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Musca domestica,Owerri West,Nekede,Apr/May,18,2.0,108,108,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Musca domestica,Owerri West,Nekede,Jun/Jul,13,2.0,108,108,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Musca domestica,Owerri West,Nekede,Aug/Sep,19,3.0,108,108,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Musca domestica,Owerri West,Nekede,Oct/Nov,20,2.0,108,108,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Musca domestica,Owerri West,Nekede,Dec/Jan,20,2.0,108,108,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Musca domestica,Owerri West,Nekede,Feb/Mar,18,2.0,108,108,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Musca domestica,Owerri West,Ihiagwa,Apr/May,15,1.0,92,92,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Musca domestica,Owerri West,Ihiagwa,Jun/Jul,11,1.0,92,92,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Musca domestica,Owerri West,Ihiagwa,Aug/Sep,13,1.0,92,92,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Musca domestica,Owerri West,Ihiagwa,Oct/Nov,16,0.0,92,92,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Musca domestica,Owerri West,Ihiagwa,Dec/Jan,16,1.0,92,92,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Musca domestica,Owerri West,Ihiagwa,Feb/Mar,21,3.0,92,92,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Musca domestica,Owerri North,Orji,Apr/May,18,2.0,134,134,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Musca domestica,Owerri North,Orji,Jun/Jul,10,1.0,134,134,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Musca domestica,Owerri North,Orji,Aug/Sep,25,3.0,134,134,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Musca domestica,Owerri North,Orji,Oct/Nov,32,2.0,134,134,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Musca domestica,Owerri North,Orji,Dec/Jan,31,3.0,134,134,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Musca domestica,Owerri North,Orji,Feb/Mar,18,2.0,134,134,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Musca domestica,Owerri North,Naze,Apr/May,11,0.0,106,106,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Musca domestica,Owerri North,Naze,Jun/Jul,8,1.0,106,106,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Musca domestica,Owerri North,Naze,Aug/Sep,21,2.0,106,106,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Musca domestica,Owerri North,Naze,Oct/Nov,25,1.0,106,106,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Musca domestica,Owerri North,Naze,Dec/Jan,25,2.0,106,106,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Musca domestica,Owerri North,Naze,Feb/Mar,16,0.0,106,106,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Musca domestica,Owerri North,Agbala,Apr/May,10,0.0,104,104,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Musca domestica,Owerri North,Agbala,Jun/Jul,8,1.0,104,104,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Musca domestica,Owerri North,Agbala,Aug/Sep,20,2.0,104,104,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Musca domestica,Owerri North,Agbala,Oct/Nov,24,1.0,104,104,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Musca domestica,Owerri North,Agbala,Dec/Jan,25,2.0,104,104,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Musca domestica,Owerri North,Agbala,Feb/Mar,17,1.0,104,104,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Musca sorbens,Owerri North,Orji,Apr/May,7,1.0,62,62,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Musca sorbens,Owerri North,Orji,Jun/Jul,2,0.0,62,62,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Musca sorbens,Owerri North,Orji,Aug/Sep,2,0.0,62,62,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Musca sorbens,Owerri North,Orji,Oct/Nov,12,2.0,62,62,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Musca sorbens,Owerri North,Orji,Dec/Jan,22,2.0,62,62,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Musca sorbens,Owerri North,Orji,Feb/Mar,17,2.0,62,62,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Musca sorbens,Owerri North,Naze,Apr/May,4,1.0,38,38,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Musca sorbens,Owerri North,Naze,Jun/Jul,0,0.0,38,38,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Musca sorbens,Owerri North,Naze,Aug/Sep,1,0.0,38,38,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Musca sorbens,Owerri North,Naze,Oct/Nov,10,1.0,38,38,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Musca sorbens,Owerri North,Naze,Dec/Jan,16,2.0,38,38,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Musca sorbens,Owerri North,Naze,Feb/Mar,7,1.0,38,38,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Musca sorbens,Owerri North,Agbala,Apr/May,3,0.0,30,30,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Musca sorbens,Owerri North,Agbala,Jun/Jul,1,0.0,30,30,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Musca sorbens,Owerri North,Agbala,Aug/Sep,1,0.0,30,30,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Musca sorbens,Owerri North,Agbala,Oct/Nov,9,1.0,30,30,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Musca sorbens,Owerri North,Agbala,Dec/Jan,9,1.0,30,30,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Musca sorbens,Owerri North,Agbala,Feb/Mar,7,1.0,30,30,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Calliphora vomitoria,Owerri Municipal,Umezuruike Street,Apr/May,5,1.0,31,31,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Calliphora vomitoria,Owerri Municipal,Umezuruike Street,Jun/Jul,3,0.0,31,31,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Calliphora vomitoria,Owerri Municipal,Umezuruike Street,Aug/Sep,5,0.0,31,31,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Calliphora vomitoria,Owerri Municipal,Umezuruike Street,Oct/Nov,5,0.0,31,31,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Calliphora vomitoria,Owerri Municipal,Umezuruike Street,Dec/Jan,6,1.0,31,31,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Calliphora vomitoria,Owerri Municipal,Umezuruike Street,Feb/Mar,7,0.0,31,31,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Calliphora vomitoria,Owerri Municipal,Lagos Street,Apr/May,14,2.0,82,82,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Calliphora vomitoria,Owerri Municipal,Lagos Street,Jun/Jul,10,2.0,82,82,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Calliphora vomitoria,Owerri Municipal,Lagos Street,Aug/Sep,10,2.0,82,82,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Calliphora vomitoria,Owerri Municipal,Lagos Street,Oct/Nov,14,2.0,82,82,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Calliphora vomitoria,Owerri Municipal,Lagos Street,Dec/Jan,15,2.0,82,82,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Calliphora vomitoria,Owerri Municipal,Lagos Street,Feb/Mar,19,2.0,82,82,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Calliphora vomitoria,Owerri Municipal,Alvan Shell Camp,Apr/May,8,1.0,48,48,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Calliphora vomitoria,Owerri Municipal,Alvan Shell Camp,Jun/Jul,5,1.0,48,48,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Calliphora vomitoria,Owerri Municipal,Alvan Shell Camp,Aug/Sep,7,2.0,48,48,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Calliphora vomitoria,Owerri Municipal,Alvan Shell Camp,Oct/Nov,8,1.0,48,48,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Calliphora vomitoria,Owerri Municipal,Alvan Shell Camp,Dec/Jan,9,1.0,48,48,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Calliphora vomitoria,Owerri Municipal,Alvan Shell Camp,Feb/Mar,11,1.0,48,48,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Calliphora vomitoria,Owerri West,Avu,Apr/May,14,2.0,83,83,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Calliphora vomitoria,Owerri West,Avu,Jun/Jul,19,1.0,83,83,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Calliphora vomitoria,Owerri West,Avu,Aug/Sep,11,1.0,83,83,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Calliphora vomitoria,Owerri West,Avu,Oct/Nov,16,2.0,83,83,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Calliphora vomitoria,Owerri West,Avu,Dec/Jan,15,1.0,83,83,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Calliphora vomitoria,Owerri West,Avu,Feb/Mar,18,2.0,83,83,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Calliphora vomitoria,Owerri West,Nekede,Apr/May,26,2.0,146,146,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Calliphora vomitoria,Owerri West,Nekede,Jun/Jul,20,2.0,146,146,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Calliphora vomitoria,Owerri West,Nekede,Aug/Sep,18,1.0,146,146,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Calliphora vomitoria,Owerri West,Nekede,Oct/Nov,24,2.0,146,146,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Calliphora vomitoria,Owerri West,Nekede,Dec/Jan,30,2.0,146,146,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Calliphora vomitoria,Owerri West,Nekede,Feb/Mar,28,2.0,146,146,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Calliphora vomitoria,Owerri West,Ihiagwa,Apr/May,13,1.0,76,76,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Calliphora vomitoria,Owerri West,Ihiagwa,Jun/Jul,10,1.0,76,76,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Calliphora vomitoria,Owerri West,Ihiagwa,Aug/Sep,11,0.0,76,76,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Calliphora vomitoria,Owerri West,Ihiagwa,Oct/Nov,12,1.0,76,76,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Calliphora vomitoria,Owerri West,Ihiagwa,Dec/Jan,15,1.0,76,76,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Calliphora vomitoria,Owerri West,Ihiagwa,Feb/Mar,15,2.0,76,76,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Calliphora vomitoria,Owerri North,Orji,Apr/May,10,0.0,75,75,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Calliphora vomitoria,Owerri North,Orji,Jun/Jul,6,0.0,75,75,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Calliphora vomitoria,Owerri North,Orji,Aug/Sep,11,1.0,75,75,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Calliphora vomitoria,Owerri North,Orji,Oct/Nov,16,2.0,75,75,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Calliphora vomitoria,Owerri North,Orji,Dec/Jan,18,1.0,75,75,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Calliphora vomitoria,Owerri North,Orji,Feb/Mar,14,2.0,75,75,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Calliphora vomitoria,Owerri North,Naze,Apr/May,12,2.0,102,102,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Calliphora vomitoria,Owerri North,Naze,Jun/Jul,10,2.0,102,102,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Calliphora vomitoria,Owerri North,Naze,Aug/Sep,16,2.0,102,102,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Calliphora vomitoria,Owerri North,Naze,Oct/Nov,25,3.0,102,102,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Calliphora vomitoria,Owerri North,Naze,Dec/Jan,20,2.0,102,102,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Calliphora vomitoria,Owerri North,Naze,Feb/Mar,19,2.0,102,102,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Calliphora vomitoria,Owerri North,Agbala,Apr/May,8,1.0,68,68,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Calliphora vomitoria,Owerri North,Agbala,Jun/Jul,5,0.0,68,68,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Calliphora vomitoria,Owerri North,Agbala,Aug/Sep,10,1.0,68,68,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Calliphora vomitoria,Owerri North,Agbala,Oct/Nov,10,0.0,68,68,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Calliphora vomitoria,Owerri North,Agbala,Dec/Jan,21,1.0,68,68,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Calliphora vomitoria,Owerri North,Agbala,Feb/Mar,14,1.0,68,68,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Chrysomya rufifacies,Owerri Municipal,Umezuruike Street,Apr/May,7,0.0,45,45,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Chrysomya rufifacies,Owerri Municipal,Umezuruike Street,Jun/Jul,5,0.0,45,45,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Chrysomya rufifacies,Owerri Municipal,Umezuruike Street,Aug/Sep,5,0.0,45,45,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Chrysomya rufifacies,Owerri Municipal,Umezuruike Street,Oct/Nov,6,1.0,45,45,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Chrysomya rufifacies,Owerri Municipal,Umezuruike Street,Dec/Jan,10,2.0,45,45,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Chrysomya rufifacies,Owerri Municipal,Umezuruike Street,Feb/Mar,12,2.0,45,45,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Chrysomya rufifacies,Owerri Municipal,Lagos Street,Apr/May,23,2.0,122,122,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Chrysomya rufifacies,Owerri Municipal,Lagos Street,Jun/Jul,12,2.0,122,122,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Chrysomya rufifacies,Owerri Municipal,Lagos Street,Aug/Sep,17,2.0,122,122,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Chrysomya rufifacies,Owerri Municipal,Lagos Street,Oct/Nov,22,2.0,122,122,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Chrysomya rufifacies,Owerri Municipal,Lagos Street,Dec/Jan,21,2.0,122,122,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Chrysomya rufifacies,Owerri Municipal,Lagos Street,Feb/Mar,27,2.0,122,122,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Chrysomya rufifacies,Owerri Municipal,Alvan Shell Camp,Apr/May,7,0.0,38,38,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Chrysomya rufifacies,Owerri Municipal,Alvan Shell Camp,Jun/Jul,4,0.0,38,38,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Chrysomya rufifacies,Owerri Municipal,Alvan Shell Camp,Aug/Sep,6,1.0,38,38,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Chrysomya rufifacies,Owerri Municipal,Alvan Shell Camp,Oct/Nov,6,1.0,38,38,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Chrysomya rufifacies,Owerri Municipal,Alvan Shell Camp,Dec/Jan,6,1.0,38,38,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Chrysomya rufifacies,Owerri Municipal,Alvan Shell Camp,Feb/Mar,9,1.0,38,38,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Chrysomya rufifacies,Owerri West,Avu,Apr/May,18,1.0,120,120,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Chrysomya rufifacies,Owerri West,Avu,Jun/Jul,22,2.0,120,120,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Chrysomya rufifacies,Owerri West,Avu,Aug/Sep,16,1.0,120,120,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Chrysomya rufifacies,Owerri West,Avu,Oct/Nov,20,1.0,120,120,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Chrysomya rufifacies,Owerri West,Avu,Dec/Jan,24,2.0,120,120,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Chrysomya rufifacies,Owerri West,Avu,Feb/Mar,20,1.0,120,120,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Chrysomya rufifacies,Owerri West,Nekede,Apr/May,36,2.0,133,233,total_mismatch,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Chrysomya rufifacies,Owerri West,Nekede,Jun/Jul,29,2.0,133,233,total_mismatch,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Chrysomya rufifacies,Owerri West,Nekede,Aug/Sep,30,2.0,133,233,total_mismatch,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Chrysomya rufifacies,Owerri West,Nekede,Oct/Nov,47,3.0,133,233,total_mismatch,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Chrysomya rufifacies,Owerri West,Nekede,Dec/Jan,42,5.0,133,233,total_mismatch,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Chrysomya rufifacies,Owerri West,Nekede,Feb/Mar,49,2.0,133,233,total_mismatch,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Chrysomya rufifacies,Owerri West,Ihiagwa,Apr/May,19,1.0,132,132,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Chrysomya rufifacies,Owerri West,Ihiagwa,Jun/Jul,17,2.0,132,132,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Chrysomya rufifacies,Owerri West,Ihiagwa,Aug/Sep,19,2.0,132,132,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Chrysomya rufifacies,Owerri West,Ihiagwa,Oct/Nov,23,2.0,132,132,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Chrysomya rufifacies,Owerri West,Ihiagwa,Dec/Jan,25,2.0,132,132,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Chrysomya rufifacies,Owerri West,Ihiagwa,Feb/Mar,29,2.0,132,132,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Chrysomya megacephala,Owerri West,Avu,Apr/May,11,1.0,72,72,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Chrysomya megacephala,Owerri West,Avu,Jun/Jul,11,1.0,72,72,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Chrysomya megacephala,Owerri West,Avu,Aug/Sep,15,2.0,72,72,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Chrysomya megacephala,Owerri West,Avu,Oct/Nov,12,2.0,72,72,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Chrysomya megacephala,Owerri West,Avu,Dec/Jan,13,1.0,72,72,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Chrysomya megacephala,Owerri West,Avu,Feb/Mar,10,1.0,72,72,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Chrysomya megacephala,Owerri West,Nekede,Apr/May,14,1.0,85,85,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Chrysomya megacephala,Owerri West,Nekede,Jun/Jul,12,1.0,85,85,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Chrysomya megacephala,Owerri West,Nekede,Aug/Sep,10,1.0,85,85,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Chrysomya megacephala,Owerri West,Nekede,Oct/Nov,16,1.0,85,85,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Chrysomya megacephala,Owerri West,Nekede,Dec/Jan,19,2.0,85,85,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Chrysomya megacephala,Owerri West,Nekede,Feb/Mar,14,2.0,85,85,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Chrysomya megacephala,Owerri West,Ihiagwa,Apr/May,10,0.0,60,60,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Chrysomya megacephala,Owerri West,Ihiagwa,Jun/Jul,3,0.0,60,60,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Chrysomya megacephala,Owerri West,Ihiagwa,Aug/Sep,9,2.0,60,60,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Chrysomya megacephala,Owerri West,Ihiagwa,Oct/Nov,8,1.0,60,60,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Chrysomya megacephala,Owerri West,Ihiagwa,Dec/Jan,16,1.0,60,60,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Chrysomya megacephala,Owerri West,Ihiagwa,Feb/Mar,14,1.0,60,60,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Chrysomya megacephala,Owerri North,Orji,Apr/May,16,1.0,95,95,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Chrysomya megacephala,Owerri North,Orji,Jun/Jul,10,1.0,95,95,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Chrysomya megacephala,Owerri North,Orji,Aug/Sep,12,1.0,95,95,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Chrysomya megacephala,Owerri North,Orji,Oct/Nov,12,1.0,95,95,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Chrysomya megacephala,Owerri North,Orji,Dec/Jan,20,1.0,95,95,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Chrysomya megacephala,Owerri North,Orji,Feb/Mar,25,2.0,95,95,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Chrysomya megacephala,Owerri North,Naze,Apr/May,30,2.0,142,142,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Chrysomya megacephala,Owerri North,Naze,Jun/Jul,12,2.0,142,142,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Chrysomya megacephala,Owerri North,Naze,Aug/Sep,19,2.0,142,142,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Chrysomya megacephala,Owerri North,Naze,Oct/Nov,19,2.0,142,142,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Chrysomya megacephala,Owerri North,Naze,Dec/Jan,24,2.0,142,142,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Chrysomya megacephala,Owerri North,Naze,Feb/Mar,38,4.0,142,142,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Chrysomya megacephala,Owerri North,Agbala,Apr/May,7,0.0,58,58,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Chrysomya megacephala,Owerri North,Agbala,Jun/Jul,5,0.0,58,58,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Chrysomya megacephala,Owerri North,Agbala,Aug/Sep,7,0.0,58,58,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Chrysomya megacephala,Owerri North,Agbala,Oct/Nov,14,1.0,58,58,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Chrysomya megacephala,Owerri North,Agbala,Dec/Jan,17,1.0,58,58,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Chrysomya megacephala,Owerri North,Agbala,Feb/Mar,8,1.0,58,58,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Periplaneta americana,Owerri Municipal,Umezuruike Street,Apr/May,18,1.0,111,111,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Periplaneta americana,Owerri Municipal,Umezuruike Street,Jun/Jul,16,1.0,111,111,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Periplaneta americana,Owerri Municipal,Umezuruike Street,Aug/Sep,18,1.0,111,111,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Periplaneta americana,Owerri Municipal,Umezuruike Street,Oct/Nov,21,1.0,111,111,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Periplaneta americana,Owerri Municipal,Umezuruike Street,Dec/Jan,19,2.0,111,111,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Periplaneta americana,Owerri Municipal,Umezuruike Street,Feb/Mar,19,1.0,111,111,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Periplaneta americana,Owerri Municipal,Lagos Street,Apr/May,30,2.0,187,187,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Periplaneta americana,Owerri Municipal,Lagos Street,Jun/Jul,28,2.0,187,187,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Periplaneta americana,Owerri Municipal,Lagos Street,Aug/Sep,30,3.0,187,187,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Periplaneta americana,Owerri Municipal,Lagos Street,Oct/Nov,33,2.0,187,187,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Periplaneta americana,Owerri Municipal,Lagos Street,Dec/Jan,35,3.0,187,187,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Periplaneta americana,Owerri Municipal,Lagos Street,Feb/Mar,31,2.0,187,187,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Periplaneta americana,Owerri Municipal,Alvan Shell Camp,Apr/May,14,1.0,85,85,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Periplaneta americana,Owerri Municipal,Alvan Shell Camp,Jun/Jul,11,0.0,85,85,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Periplaneta americana,Owerri Municipal,Alvan Shell Camp,Aug/Sep,11,1.0,85,85,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Periplaneta americana,Owerri Municipal,Alvan Shell Camp,Oct/Nov,17,1.0,85,85,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Periplaneta americana,Owerri Municipal,Alvan Shell Camp,Dec/Jan,20,1.0,85,85,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Periplaneta americana,Owerri Municipal,Alvan Shell Camp,Feb/Mar,12,1.0,85,85,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Periplaneta americana,Owerri West,Avu,Apr/May,13,1.0,85,85,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Periplaneta americana,Owerri West,Avu,Jun/Jul,10,1.0,85,85,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Periplaneta americana,Owerri West,Avu,Aug/Sep,14,1.0,85,85,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Periplaneta americana,Owerri West,Avu,Oct/Nov,14,1.0,85,85,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Periplaneta americana,Owerri West,Avu,Dec/Jan,16,3.0,85,85,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Periplaneta americana,Owerri West,Avu,Feb/Mar,18,1.0,85,85,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Periplaneta americana,Owerri West,Nekede,Apr/May,26,2.0,173,173,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Periplaneta americana,Owerri West,Nekede,Jun/Jul,22,2.0,173,173,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Periplaneta americana,Owerri West,Nekede,Aug/Sep,28,2.0,173,173,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Periplaneta americana,Owerri West,Nekede,Oct/Nov,30,5.0,173,173,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Periplaneta americana,Owerri West,Nekede,Dec/Jan,35,4.0,173,173,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Periplaneta americana,Owerri West,Nekede,Feb/Mar,32,4.0,173,173,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Periplaneta americana,Owerri West,Ihiagwa,Apr/May,16,1.0,109,109,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Periplaneta americana,Owerri West,Ihiagwa,Jun/Jul,12,1.0,109,109,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Periplaneta americana,Owerri West,Ihiagwa,Aug/Sep,20,2.0,109,109,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Periplaneta americana,Owerri West,Ihiagwa,Oct/Nov,18,2.0,109,109,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Periplaneta americana,Owerri West,Ihiagwa,Dec/Jan,22,1.0,109,109,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Periplaneta americana,Owerri West,Ihiagwa,Feb/Mar,21,2.0,109,109,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Periplaneta americana,Owerri North,Orji,Apr/May,18,2.0,128,128,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Periplaneta americana,Owerri North,Orji,Jun/Jul,12,1.0,128,128,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Periplaneta americana,Owerri North,Orji,Aug/Sep,19,2.0,128,128,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Periplaneta americana,Owerri North,Orji,Oct/Nov,24,2.0,128,128,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Periplaneta americana,Owerri North,Orji,Dec/Jan,30,5.0,128,128,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Periplaneta americana,Owerri North,Orji,Feb/Mar,25,3.0,128,128,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Periplaneta americana,Owerri North,Naze,Apr/May,17,1.0,115,115,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Periplaneta americana,Owerri North,Naze,Jun/Jul,13,1.0,115,115,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Periplaneta americana,Owerri North,Naze,Aug/Sep,17,1.0,115,115,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Periplaneta americana,Owerri North,Naze,Oct/Nov,25,2.0,115,115,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Periplaneta americana,Owerri North,Naze,Dec/Jan,24,1.0,115,115,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Periplaneta americana,Owerri North,Naze,Feb/Mar,19,1.0,115,115,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Periplaneta americana,Owerri North,Agbala,Apr/May,13,1.0,95,95,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Periplaneta americana,Owerri North,Agbala,Jun/Jul,10,0.0,95,95,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Periplaneta americana,Owerri North,Agbala,Aug/Sep,15,1.0,95,95,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Periplaneta americana,Owerri North,Agbala,Oct/Nov,16,1.0,95,95,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Periplaneta americana,Owerri North,Agbala,Dec/Jan,22,2.0,95,95,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Periplaneta americana,Owerri North,Agbala,Feb/Mar,19,1.0,95,95,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Supella longipalpa,Owerri Municipal,Umezuruike Street,Apr/May,5,1.0,27,27,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Supella longipalpa,Owerri Municipal,Umezuruike Street,Jun/Jul,4,1.0,27,27,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Supella longipalpa,Owerri Municipal,Umezuruike Street,Aug/Sep,1,0.0,27,27,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Supella longipalpa,Owerri Municipal,Umezuruike Street,Oct/Nov,4,1.0,27,27,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Supella longipalpa,Owerri Municipal,Umezuruike Street,Dec/Jan,8,1.0,27,27,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Supella longipalpa,Owerri Municipal,Umezuruike Street,Feb/Mar,5,1.0,27,27,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Supella longipalpa,Owerri Municipal,Lagos Street,Apr/May,3,0.0,21,21,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Supella longipalpa,Owerri Municipal,Lagos Street,Jun/Jul,1,0.0,21,21,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Supella longipalpa,Owerri Municipal,Lagos Street,Aug/Sep,1,0.0,21,21,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Supella longipalpa,Owerri Municipal,Lagos Street,Oct/Nov,3,0.0,21,21,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Supella longipalpa,Owerri Municipal,Lagos Street,Dec/Jan,7,1.0,21,21,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Supella longipalpa,Owerri Municipal,Lagos Street,Feb/Mar,6,1.0,21,21,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Supella longipalpa,Owerri Municipal,Alvan Shell Camp,Apr/May,2,0.0,8,8,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Supella longipalpa,Owerri Municipal,Alvan Shell Camp,Jun/Jul,0,0.0,8,8,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Supella longipalpa,Owerri Municipal,Alvan Shell Camp,Aug/Sep,0,0.0,8,8,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Supella longipalpa,Owerri Municipal,Alvan Shell Camp,Oct/Nov,3,1.0,8,8,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Supella longipalpa,Owerri Municipal,Alvan Shell Camp,Dec/Jan,1,0.0,8,8,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Supella longipalpa,Owerri Municipal,Alvan Shell Camp,Feb/Mar,2,1.0,8,8,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Blattella germanica,Owerri Municipal,Umezuruike Street,Apr/May,7,1.0,29,29,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Blattella germanica,Owerri Municipal,Umezuruike Street,Jun/Jul,3,0.0,29,29,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Blattella germanica,Owerri Municipal,Umezuruike Street,Aug/Sep,3,1.0,29,29,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Blattella germanica,Owerri Municipal,Umezuruike Street,Oct/Nov,5,1.0,29,29,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Blattella germanica,Owerri Municipal,Umezuruike Street,Dec/Jan,5,1.0,29,29,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Blattella germanica,Owerri Municipal,Umezuruike Street,Feb/Mar,6,2.0,29,29,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Blattella germanica,Owerri Municipal,Lagos Street,Apr/May,6,1.0,35,35,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Blattella germanica,Owerri Municipal,Lagos Street,Jun/Jul,7,1.0,35,35,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Blattella germanica,Owerri Municipal,Lagos Street,Aug/Sep,5,1.0,35,35,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Blattella germanica,Owerri Municipal,Lagos Street,Oct/Nov,4,1.0,35,35,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Blattella germanica,Owerri Municipal,Lagos Street,Dec/Jan,8,2.0,35,35,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Blattella germanica,Owerri Municipal,Lagos Street,Feb/Mar,5,1.0,35,35,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Blattella germanica,Owerri Municipal,Alvan Shell Camp,Apr/May,2,0.0,10,10,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Blattella germanica,Owerri Municipal,Alvan Shell Camp,Jun/Jul,0,0.0,10,10,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Blattella germanica,Owerri Municipal,Alvan Shell Camp,Aug/Sep,0,0.0,10,10,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Blattella germanica,Owerri Municipal,Alvan Shell Camp,Oct/Nov,2,0.0,10,10,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Blattella germanica,Owerri Municipal,Alvan Shell Camp,Dec/Jan,5,1.0,10,10,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Blattella germanica,Owerri Municipal,Alvan Shell Camp,Feb/Mar,1,0.0,10,10,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Blattella germanica,Owerri West,Avu,Apr/May,5,1.0,54,54,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Blattella germanica,Owerri West,Avu,Jun/Jul,0,0.0,54,54,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Blattella germanica,Owerri West,Avu,Aug/Sep,2,1.0,54,54,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Blattella germanica,Owerri West,Avu,Oct/Nov,15,2.0,54,54,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Blattella germanica,Owerri West,Avu,Dec/Jan,21,3.0,54,54,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Blattella germanica,Owerri West,Avu,Feb/Mar,11,2.0,54,54,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Blattella germanica,Owerri West,Nekede,Apr/May,4,0.0,38,38,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Blattella germanica,Owerri West,Nekede,Jun/Jul,4,1.0,38,38,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Blattella germanica,Owerri West,Nekede,Aug/Sep,6,1.0,38,38,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Blattella germanica,Owerri West,Nekede,Oct/Nov,12,1.0,38,38,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Blattella germanica,Owerri West,Nekede,Dec/Jan,5,1.0,38,38,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Blattella germanica,Owerri West,Nekede,Feb/Mar,7,1.0,38,38,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Blattella germanica,Owerri West,Ihiagwa,Apr/May,8,1.0,2,26,total_mismatch,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Blattella germanica,Owerri West,Ihiagwa,Jun/Jul,2,0.0,2,26,total_mismatch,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Blattella germanica,Owerri West,Ihiagwa,Aug/Sep,2,0.0,2,26,total_mismatch,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Blattella germanica,Owerri West,Ihiagwa,Oct/Nov,6,1.0,2,26,total_mismatch,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Blattella germanica,Owerri West,Ihiagwa,Dec/Jan,4,0.0,2,26,total_mismatch,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Blattella germanica,Owerri West,Ihiagwa,Feb/Mar,4,0.0,2,26,total_mismatch,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Blattella germanica,Owerri North,Orji,Apr/May,8,2.0,65,65,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Blattella germanica,Owerri North,Orji,Jun/Jul,7,1.0,65,65,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Blattella germanica,Owerri North,Orji,Aug/Sep,10,1.0,65,65,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Blattella germanica,Owerri North,Orji,Oct/Nov,12,1.0,65,65,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Blattella germanica,Owerri North,Orji,Dec/Jan,15,2.0,65,65,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Blattella germanica,Owerri North,Orji,Feb/Mar,13,2.0,65,65,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Blattella germanica,Owerri North,Naze,Apr/May,5,1.0,45,45,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Blattella germanica,Owerri North,Naze,Jun/Jul,11,2.0,45,45,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Blattella germanica,Owerri North,Naze,Aug/Sep,1,0.0,45,45,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Blattella germanica,Owerri North,Naze,Oct/Nov,15,1.0,45,45,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Blattella germanica,Owerri North,Naze,Dec/Jan,8,1.0,45,45,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Blattella germanica,Owerri North,Naze,Feb/Mar,5,1.0,45,45,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Blattella germanica,Owerri North,Agbala,Apr/May,2,0.0,16,16,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Blattella germanica,Owerri North,Agbala,Jun/Jul,0,0.0,16,16,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Blattella germanica,Owerri North,Agbala,Aug/Sep,0,0.0,16,16,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Blattella germanica,Owerri North,Agbala,Oct/Nov,4,0.0,16,16,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Blattella germanica,Owerri North,Agbala,Dec/Jan,6,1.0,16,16,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Blattella germanica,Owerri North,Agbala,Feb/Mar,4,0.0,16,16,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Anopheles gambiae complex,Owerri Municipal,Umezuruike Street,Apr/May,9,1.0,44,44,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Anopheles gambiae complex,Owerri Municipal,Umezuruike Street,Jun/Jul,0,0.0,44,44,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Anopheles gambiae complex,Owerri Municipal,Umezuruike Street,Aug/Sep,2,0.0,44,44,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Anopheles gambiae complex,Owerri Municipal,Umezuruike Street,Oct/Nov,13,0.0,44,44,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Anopheles gambiae complex,Owerri Municipal,Umezuruike Street,Dec/Jan,12,1.0,44,44,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Anopheles gambiae complex,Owerri Municipal,Umezuruike Street,Feb/Mar,8,1.0,44,44,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Anopheles gambiae complex,Owerri Municipal,Lagos Street,Apr/May,14,2.0,102,102,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Anopheles gambiae complex,Owerri Municipal,Lagos Street,Jun/Jul,11,1.0,102,102,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Anopheles gambiae complex,Owerri Municipal,Lagos Street,Aug/Sep,15,2.0,102,102,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Anopheles gambiae complex,Owerri Municipal,Lagos Street,Oct/Nov,18,1.0,102,102,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Anopheles gambiae complex,Owerri Municipal,Lagos Street,Dec/Jan,19,2.0,102,102,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Anopheles gambiae complex,Owerri Municipal,Lagos Street,Feb/Mar,25,3.0,102,102,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Anopheles gambiae complex,Owerri Municipal,Alvan Shell Camp,Apr/May,11,1.0,80,80,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Anopheles gambiae complex,Owerri Municipal,Alvan Shell Camp,Jun/Jul,10,1.0,80,80,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Anopheles gambiae complex,Owerri Municipal,Alvan Shell Camp,Aug/Sep,10,1.0,80,80,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Anopheles gambiae complex,Owerri Municipal,Alvan Shell Camp,Oct/Nov,21,2.0,80,80,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Anopheles gambiae complex,Owerri Municipal,Alvan Shell Camp,Dec/Jan,18,1.0,80,80,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Anopheles gambiae complex,Owerri Municipal,Alvan Shell Camp,Feb/Mar,10,1.0,80,80,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Anopheles gambiae complex,Owerri West,Avu,Apr/May,7,1.0,64,64,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Anopheles gambiae complex,Owerri West,Avu,Jun/Jul,4,1.0,64,64,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Anopheles gambiae complex,Owerri West,Avu,Aug/Sep,10,1.0,64,64,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Anopheles gambiae complex,Owerri West,Avu,Oct/Nov,14,1.0,64,64,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Anopheles gambiae complex,Owerri West,Avu,Dec/Jan,17,2.0,64,64,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Anopheles gambiae complex,Owerri West,Avu,Feb/Mar,12,1.0,64,64,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Anopheles gambiae complex,Owerri West,Nekede,Apr/May,9,1.0,74,74,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Anopheles gambiae complex,Owerri West,Nekede,Jun/Jul,6,1.0,74,74,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Anopheles gambiae complex,Owerri West,Nekede,Aug/Sep,12,1.0,74,74,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Anopheles gambiae complex,Owerri West,Nekede,Oct/Nov,16,2.0,74,74,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Anopheles gambiae complex,Owerri West,Nekede,Dec/Jan,17,1.0,74,74,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Anopheles gambiae complex,Owerri West,Nekede,Feb/Mar,14,1.0,74,74,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Anopheles gambiae complex,Owerri West,Ihiagwa,Apr/May,4,0.0,40,40,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Anopheles gambiae complex,Owerri West,Ihiagwa,Jun/Jul,0,0.0,40,40,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Anopheles gambiae complex,Owerri West,Ihiagwa,Aug/Sep,4,0.0,40,40,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Anopheles gambiae complex,Owerri West,Ihiagwa,Oct/Nov,13,0.0,40,40,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Anopheles gambiae complex,Owerri West,Ihiagwa,Dec/Jan,9,1.0,40,40,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Anopheles gambiae complex,Owerri West,Ihiagwa,Feb/Mar,10,0.0,40,40,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Anopheles gambiae complex,Owerri North,Orji,Apr/May,5,1.0,38,38,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Anopheles gambiae complex,Owerri North,Orji,Jun/Jul,4,1.0,38,38,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Anopheles gambiae complex,Owerri North,Orji,Aug/Sep,7,1.0,38,38,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Anopheles gambiae complex,Owerri North,Orji,Oct/Nov,8,1.0,38,38,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Anopheles gambiae complex,Owerri North,Orji,Dec/Jan,8,1.0,38,38,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Anopheles gambiae complex,Owerri North,Orji,Feb/Mar,6,1.0,38,38,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Anopheles gambiae complex,Owerri North,Naze,Apr/May,3,0.0,21,21,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Anopheles gambiae complex,Owerri North,Naze,Jun/Jul,2,0.0,21,21,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Anopheles gambiae complex,Owerri North,Naze,Aug/Sep,3,0.0,21,21,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Anopheles gambiae complex,Owerri North,Naze,Oct/Nov,6,1.0,21,21,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Anopheles gambiae complex,Owerri North,Naze,Dec/Jan,4,0.0,21,21,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Anopheles gambiae complex,Owerri North,Naze,Feb/Mar,3,0.0,21,21,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Anopheles gambiae complex,Owerri North,Agbala,Apr/May,2,0.0,13,13,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Anopheles gambiae complex,Owerri North,Agbala,Jun/Jul,0,0.0,13,13,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Anopheles gambiae complex,Owerri North,Agbala,Aug/Sep,0,0.0,13,13,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Anopheles gambiae complex,Owerri North,Agbala,Oct/Nov,4,0.0,13,13,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Anopheles gambiae complex,Owerri North,Agbala,Dec/Jan,5,1.0,13,13,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Anopheles gambiae complex,Owerri North,Agbala,Feb/Mar,2,0.0,13,13,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Culex quinquefasciatus,Owerri Municipal,Umezuruike Street,Apr/May,4,0.0,34,34,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Culex quinquefasciatus,Owerri Municipal,Umezuruike Street,Jun/Jul,3,0.0,34,34,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Culex quinquefasciatus,Owerri Municipal,Umezuruike Street,Aug/Sep,7,1.0,34,34,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Culex quinquefasciatus,Owerri Municipal,Umezuruike Street,Oct/Nov,7,1.0,34,34,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Culex quinquefasciatus,Owerri Municipal,Umezuruike Street,Dec/Jan,5,0.0,34,34,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Culex quinquefasciatus,Owerri Municipal,Umezuruike Street,Feb/Mar,8,1.0,34,34,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Culex quinquefasciatus,Owerri Municipal,Lagos Street,Apr/May,9,1.0,62,62,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Culex quinquefasciatus,Owerri Municipal,Lagos Street,Jun/Jul,7,1.0,62,62,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Culex quinquefasciatus,Owerri Municipal,Lagos Street,Aug/Sep,10,2.0,62,62,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Culex quinquefasciatus,Owerri Municipal,Lagos Street,Oct/Nov,14,2.0,62,62,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Culex quinquefasciatus,Owerri Municipal,Lagos Street,Dec/Jan,10,2.0,62,62,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Culex quinquefasciatus,Owerri Municipal,Lagos Street,Feb/Mar,12,2.0,62,62,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Culex quinquefasciatus,Owerri Municipal,Alvan Shell Camp,Apr/May,7,1.0,52,52,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Culex quinquefasciatus,Owerri Municipal,Alvan Shell Camp,Jun/Jul,5,1.0,52,52,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Culex quinquefasciatus,Owerri Municipal,Alvan Shell Camp,Aug/Sep,8,1.0,52,52,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Culex quinquefasciatus,Owerri Municipal,Alvan Shell Camp,Oct/Nov,12,2.0,52,52,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Culex quinquefasciatus,Owerri Municipal,Alvan Shell Camp,Dec/Jan,8,1.0,52,52,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Culex quinquefasciatus,Owerri Municipal,Alvan Shell Camp,Feb/Mar,12,2.0,52,52,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Culex quinquefasciatus,Owerri West,Avu,Apr/May,3,0.0,28,28,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Culex quinquefasciatus,Owerri West,Avu,Jun/Jul,3,0.0,28,28,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Culex quinquefasciatus,Owerri West,Avu,Aug/Sep,6,1.0,28,28,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Culex quinquefasciatus,Owerri West,Avu,Oct/Nov,4,0.0,28,28,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Culex quinquefasciatus,Owerri West,Avu,Dec/Jan,5,1.0,28,28,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Culex quinquefasciatus,Owerri West,Avu,Feb/Mar,7,1.0,28,28,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Culex quinquefasciatus,Owerri West,Nekede,Apr/May,5,1.0,42,42,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Culex quinquefasciatus,Owerri West,Nekede,Jun/Jul,3,1.0,42,42,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Culex quinquefasciatus,Owerri West,Nekede,Aug/Sep,6,1.0,42,42,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Culex quinquefasciatus,Owerri West,Nekede,Oct/Nov,12,1.0,42,42,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Culex quinquefasciatus,Owerri West,Nekede,Dec/Jan,8,1.0,42,42,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Culex quinquefasciatus,Owerri West,Nekede,Feb/Mar,8,1.0,42,42,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Culex quinquefasciatus,Owerri West,Ihiagwa,Apr/May,0,0.0,12,12,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Culex quinquefasciatus,Owerri West,Ihiagwa,Jun/Jul,0,0.0,12,12,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Culex quinquefasciatus,Owerri West,Ihiagwa,Aug/Sep,0,0.0,12,12,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Culex quinquefasciatus,Owerri West,Ihiagwa,Oct/Nov,4,0.0,12,12,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Culex quinquefasciatus,Owerri West,Ihiagwa,Dec/Jan,5,1.0,12,12,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Culex quinquefasciatus,Owerri West,Ihiagwa,Feb/Mar,3,0.0,12,12,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Culex quinquefasciatus,Owerri North,Orji,Apr/May,6,1.0,60,60,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Culex quinquefasciatus,Owerri North,Orji,Jun/Jul,8,1.0,60,60,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Culex quinquefasciatus,Owerri North,Orji,Aug/Sep,10,2.0,60,60,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Culex quinquefasciatus,Owerri North,Orji,Oct/Nov,12,2.0,60,60,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Culex quinquefasciatus,Owerri North,Orji,Dec/Jan,14,1.0,60,60,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Culex quinquefasciatus,Owerri North,Orji,Feb/Mar,10,1.0,60,60,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Culex quinquefasciatus,Owerri North,Naze,Apr/May,6,1.0,58,58,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Culex quinquefasciatus,Owerri North,Naze,Jun/Jul,6,1.0,58,58,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Culex quinquefasciatus,Owerri North,Naze,Aug/Sep,10,1.0,58,58,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Culex quinquefasciatus,Owerri North,Naze,Oct/Nov,10,1.0,58,58,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Culex quinquefasciatus,Owerri North,Naze,Dec/Jan,14,2.0,58,58,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Culex quinquefasciatus,Owerri North,Naze,Feb/Mar,12,1.0,58,58,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Culex quinquefasciatus,Owerri North,Agbala,Apr/May,2,0.0,19,19,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Culex quinquefasciatus,Owerri North,Agbala,Jun/Jul,0,0.0,19,19,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Culex quinquefasciatus,Owerri North,Agbala,Aug/Sep,0,0.0,19,19,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Culex quinquefasciatus,Owerri North,Agbala,Oct/Nov,7,1.0,19,19,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Culex quinquefasciatus,Owerri North,Agbala,Dec/Jan,8,1.0,19,19,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Culex quinquefasciatus,Owerri North,Agbala,Feb/Mar,2,0.0,19,19,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Aedes aegypti,Owerri Municipal,Umezuruike Street,Apr/May,5,0.0,22,22,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Aedes aegypti,Owerri Municipal,Umezuruike Street,Jun/Jul,2,0.0,22,22,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Aedes aegypti,Owerri Municipal,Umezuruike Street,Aug/Sep,4,1.0,22,22,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Aedes aegypti,Owerri Municipal,Umezuruike Street,Oct/Nov,3,0.0,22,22,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Aedes aegypti,Owerri Municipal,Umezuruike Street,Dec/Jan,4,1.0,22,22,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Aedes aegypti,Owerri Municipal,Umezuruike Street,Feb/Mar,4,0.0,22,22,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Aedes aegypti,Owerri Municipal,Lagos Street,Apr/May,9,1.0,58,58,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Aedes aegypti,Owerri Municipal,Lagos Street,Jun/Jul,10,1.0,58,58,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Aedes aegypti,Owerri Municipal,Lagos Street,Aug/Sep,8,1.0,58,58,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Aedes aegypti,Owerri Municipal,Lagos Street,Oct/Nov,9,2.0,58,58,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Aedes aegypti,Owerri Municipal,Lagos Street,Dec/Jan,12,2.0,58,58,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Aedes aegypti,Owerri Municipal,Lagos Street,Feb/Mar,10,1.0,58,58,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Aedes aegypti,Owerri Municipal,Alvan Shell Camp,Apr/May,6,1.0,32,32,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Aedes aegypti,Owerri Municipal,Alvan Shell Camp,Jun/Jul,0,0.0,32,32,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Aedes aegypti,Owerri Municipal,Alvan Shell Camp,Aug/Sep,0,0.0,32,32,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Aedes aegypti,Owerri Municipal,Alvan Shell Camp,Oct/Nov,10,1.0,32,32,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Aedes aegypti,Owerri Municipal,Alvan Shell Camp,Dec/Jan,10,1.0,32,32,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Aedes aegypti,Owerri Municipal,Alvan Shell Camp,Feb/Mar,6,1.0,32,32,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Aedes aegypti,Owerri West,Avu,Apr/May,0,0.0,10,10,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Aedes aegypti,Owerri West,Avu,Jun/Jul,0,0.0,10,10,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Aedes aegypti,Owerri West,Avu,Aug/Sep,0,0.0,10,10,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Aedes aegypti,Owerri West,Avu,Oct/Nov,3,0.0,10,10,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Aedes aegypti,Owerri West,Avu,Dec/Jan,4,1.0,10,10,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Aedes aegypti,Owerri West,Avu,Feb/Mar,3,0.0,10,10,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Aedes aegypti,Owerri West,Nekede,Apr/May,5,1.0,30,30,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Aedes aegypti,Owerri West,Nekede,Jun/Jul,4,1.0,30,30,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Aedes aegypti,Owerri West,Nekede,Aug/Sep,3,1.0,30,30,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Aedes aegypti,Owerri West,Nekede,Oct/Nov,4,1.0,30,30,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Aedes aegypti,Owerri West,Nekede,Dec/Jan,9,2.0,30,30,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Aedes aegypti,Owerri West,Nekede,Feb/Mar,5,2.0,30,30,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Aedes aegypti,Owerri West,Ihiagwa,Apr/May,2,0.0,18,18,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Aedes aegypti,Owerri West,Ihiagwa,Jun/Jul,0,0.0,18,18,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Aedes aegypti,Owerri West,Ihiagwa,Aug/Sep,4,1.0,18,18,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Aedes aegypti,Owerri West,Ihiagwa,Oct/Nov,4,1.0,18,18,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Aedes aegypti,Owerri West,Ihiagwa,Dec/Jan,5,1.0,18,18,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Aedes aegypti,Owerri West,Ihiagwa,Feb/Mar,3,1.0,18,18,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Aedes aegypti,Owerri North,Orji,Apr/May,2,1.0,24,24,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Aedes aegypti,Owerri North,Orji,Jun/Jul,0,0.0,24,24,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Aedes aegypti,Owerri North,Orji,Aug/Sep,2,1.0,24,24,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Aedes aegypti,Owerri North,Orji,Oct/Nov,6,1.0,24,24,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Aedes aegypti,Owerri North,Orji,Dec/Jan,10,1.0,24,24,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Aedes aegypti,Owerri North,Orji,Feb/Mar,4,1.0,24,24,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Aedes aegypti,Owerri North,Naze,Apr/May,0,0.0,12,12,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Aedes aegypti,Owerri North,Naze,Jun/Jul,0,0.0,12,12,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Aedes aegypti,Owerri North,Naze,Aug/Sep,2,0.0,12,12,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Aedes aegypti,Owerri North,Naze,Oct/Nov,3,1.0,12,12,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Aedes aegypti,Owerri North,Naze,Dec/Jan,5,1.0,12,12,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Aedes aegypti,Owerri North,Naze,Feb/Mar,2,0.0,12,12,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0
+Aedes aegypti,Owerri North,Agbala,Apr/May,0,0.0,4,4,ok,1,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+Aedes aegypti,Owerri North,Agbala,Jun/Jul,0,0.0,4,4,ok,2,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+Aedes aegypti,Owerri North,Agbala,Aug/Sep,0,0.0,4,4,ok,3,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+Aedes aegypti,Owerri North,Agbala,Oct/Nov,2,0.0,4,4,ok,4,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+Aedes aegypti,Owerri North,Agbala,Dec/Jan,2,0.0,4,4,ok,5,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+Aedes aegypti,Owerri North,Agbala,Feb/Mar,0,0.0,4,4,ok,6,276,368,93,32.097,69.538,121.86,6,53.0,0.0

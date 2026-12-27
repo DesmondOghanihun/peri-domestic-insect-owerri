@@ -1,0 +1,7 @@
+period_index,period_label,day_start,day_end,days_in_block,mean_temp_c,mean_humidity_pct,total_rainfall_mm,rainy_days,max_daily_rainfall_mm,wet_day_fraction
+1,Apr/May,1,61,61,31.344,80.475,23.1,8,4.7,1.0
+2,Jun/Jul,62,122,61,30.754,78.213,291.55,46,35.0,1.0
+3,Aug/Sep,123,183,61,29.639,82.885,869.35,45,81.0,1.0
+4,Oct/Nov,184,214,31,30.387,82.387,28.12,25,2.52,1.0
+5,Dec/Jan,215,275,61,32.049,74.738,89.82,9,45.0,0.016
+6,Feb/Mar,276,368,93,32.097,69.538,121.86,6,53.0,0.0

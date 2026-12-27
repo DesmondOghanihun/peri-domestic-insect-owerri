@@ -1,0 +1,487 @@
+species,lga,location,period,mean,sem,total_reported,total_calculated,flag
+Musca domestica,Owerri Municipal,Umezuruike Street,Apr/May,8,2.00,80,80,ok
+Musca domestica,Owerri Municipal,Umezuruike Street,Jun/Jul,9,1.00,80,80,ok
+Musca domestica,Owerri Municipal,Umezuruike Street,Aug/Sep,12,2.00,80,80,ok
+Musca domestica,Owerri Municipal,Umezuruike Street,Oct/Nov,12,1.00,80,80,ok
+Musca domestica,Owerri Municipal,Umezuruike Street,Dec/Jan,20,1.00,80,80,ok
+Musca domestica,Owerri Municipal,Umezuruike Street,Feb/Mar,19,2.00,80,80,ok
+Musca domestica,Owerri Municipal,Lagos Street,Apr/May,15,1.00,130,130,ok
+Musca domestica,Owerri Municipal,Lagos Street,Jun/Jul,15,2.00,130,130,ok
+Musca domestica,Owerri Municipal,Lagos Street,Aug/Sep,18,1.00,130,130,ok
+Musca domestica,Owerri Municipal,Lagos Street,Oct/Nov,23,2.00,130,130,ok
+Musca domestica,Owerri Municipal,Lagos Street,Dec/Jan,27,3.00,130,130,ok
+Musca domestica,Owerri Municipal,Lagos Street,Feb/Mar,32,3.00,130,130,ok
+Musca domestica,Owerri Municipal,Alvan Shell Camp,Apr/May,7,0.00,61,61,ok
+Musca domestica,Owerri Municipal,Alvan Shell Camp,Jun/Jul,6,0.00,61,61,ok
+Musca domestica,Owerri Municipal,Alvan Shell Camp,Aug/Sep,10,1.00,61,61,ok
+Musca domestica,Owerri Municipal,Alvan Shell Camp,Oct/Nov,13,1.00,61,61,ok
+Musca domestica,Owerri Municipal,Alvan Shell Camp,Dec/Jan,11,1.00,61,61,ok
+Musca domestica,Owerri Municipal,Alvan Shell Camp,Feb/Mar,14,2.00,61,61,ok
+Musca domestica,Owerri West,Avu,Apr/May,16,2.00,101,101,ok
+Musca domestica,Owerri West,Avu,Jun/Jul,12,1.00,101,101,ok
+Musca domestica,Owerri West,Avu,Aug/Sep,15,1.00,101,101,ok
+Musca domestica,Owerri West,Avu,Oct/Nov,19,1.00,101,101,ok
+Musca domestica,Owerri West,Avu,Dec/Jan,19,2.00,101,101,ok
+Musca domestica,Owerri West,Avu,Feb/Mar,20,3.00,101,101,ok
+Musca domestica,Owerri West,Nekede,Apr/May,18,2.00,108,108,ok
+Musca domestica,Owerri West,Nekede,Jun/Jul,13,2.00,108,108,ok
+Musca domestica,Owerri West,Nekede,Aug/Sep,19,3.00,108,108,ok
+Musca domestica,Owerri West,Nekede,Oct/Nov,20,2.00,108,108,ok
+Musca domestica,Owerri West,Nekede,Dec/Jan,20,2.00,108,108,ok
+Musca domestica,Owerri West,Nekede,Feb/Mar,18,2.00,108,108,ok
+Musca domestica,Owerri West,Ihiagwa,Apr/May,15,1.00,92,92,ok
+Musca domestica,Owerri West,Ihiagwa,Jun/Jul,11,1.00,92,92,ok
+Musca domestica,Owerri West,Ihiagwa,Aug/Sep,13,1.00,92,92,ok
+Musca domestica,Owerri West,Ihiagwa,Oct/Nov,16,0.00,92,92,ok
+Musca domestica,Owerri West,Ihiagwa,Dec/Jan,16,1.00,92,92,ok
+Musca domestica,Owerri West,Ihiagwa,Feb/Mar,21,3.00,92,92,ok
+Musca domestica,Owerri North,Orji,Apr/May,18,2.00,134,134,ok
+Musca domestica,Owerri North,Orji,Jun/Jul,10,1.00,134,134,ok
+Musca domestica,Owerri North,Orji,Aug/Sep,25,3.00,134,134,ok
+Musca domestica,Owerri North,Orji,Oct/Nov,32,2.00,134,134,ok
+Musca domestica,Owerri North,Orji,Dec/Jan,31,3.00,134,134,ok
+Musca domestica,Owerri North,Orji,Feb/Mar,18,2.00,134,134,ok
+Musca domestica,Owerri North,Naze,Apr/May,11,0.00,106,106,ok
+Musca domestica,Owerri North,Naze,Jun/Jul,8,1.00,106,106,ok
+Musca domestica,Owerri North,Naze,Aug/Sep,21,2.00,106,106,ok
+Musca domestica,Owerri North,Naze,Oct/Nov,25,1.00,106,106,ok
+Musca domestica,Owerri North,Naze,Dec/Jan,25,2.00,106,106,ok
+Musca domestica,Owerri North,Naze,Feb/Mar,16,0.00,106,106,ok
+Musca domestica,Owerri North,Agbala,Apr/May,10,0.00,104,104,ok
+Musca domestica,Owerri North,Agbala,Jun/Jul,8,1.00,104,104,ok
+Musca domestica,Owerri North,Agbala,Aug/Sep,20,2.00,104,104,ok
+Musca domestica,Owerri North,Agbala,Oct/Nov,24,1.00,104,104,ok
+Musca domestica,Owerri North,Agbala,Dec/Jan,25,2.00,104,104,ok
+Musca domestica,Owerri North,Agbala,Feb/Mar,17,1.00,104,104,ok
+Musca sorbens,Owerri North,Orji,Apr/May,7,1.00,62,62,ok
+Musca sorbens,Owerri North,Orji,Jun/Jul,2,0.00,62,62,ok
+Musca sorbens,Owerri North,Orji,Aug/Sep,2,0.00,62,62,ok
+Musca sorbens,Owerri North,Orji,Oct/Nov,12,2.00,62,62,ok
+Musca sorbens,Owerri North,Orji,Dec/Jan,22,2.00,62,62,ok
+Musca sorbens,Owerri North,Orji,Feb/Mar,17,2.00,62,62,ok
+Musca sorbens,Owerri North,Naze,Apr/May,4,1.00,38,38,ok
+Musca sorbens,Owerri North,Naze,Jun/Jul,0,0.00,38,38,ok
+Musca sorbens,Owerri North,Naze,Aug/Sep,1,0.00,38,38,ok
+Musca sorbens,Owerri North,Naze,Oct/Nov,10,1.00,38,38,ok
+Musca sorbens,Owerri North,Naze,Dec/Jan,16,2.00,38,38,ok
+Musca sorbens,Owerri North,Naze,Feb/Mar,7,1.00,38,38,ok
+Musca sorbens,Owerri North,Agbala,Apr/May,3,0.00,30,30,ok
+Musca sorbens,Owerri North,Agbala,Jun/Jul,1,0.00,30,30,ok
+Musca sorbens,Owerri North,Agbala,Aug/Sep,1,0.00,30,30,ok
+Musca sorbens,Owerri North,Agbala,Oct/Nov,9,1.00,30,30,ok
+Musca sorbens,Owerri North,Agbala,Dec/Jan,9,1.00,30,30,ok
+Musca sorbens,Owerri North,Agbala,Feb/Mar,7,1.00,30,30,ok
+Calliphora vomitoria,Owerri Municipal,Umezuruike Street,Apr/May,5,1.00,31,31,ok
+Calliphora vomitoria,Owerri Municipal,Umezuruike Street,Jun/Jul,3,0.00,31,31,ok
+Calliphora vomitoria,Owerri Municipal,Umezuruike Street,Aug/Sep,5,0.00,31,31,ok
+Calliphora vomitoria,Owerri Municipal,Umezuruike Street,Oct/Nov,5,0.00,31,31,ok
+Calliphora vomitoria,Owerri Municipal,Umezuruike Street,Dec/Jan,6,1.00,31,31,ok
+Calliphora vomitoria,Owerri Municipal,Umezuruike Street,Feb/Mar,7,0.00,31,31,ok
+Calliphora vomitoria,Owerri Municipal,Lagos Street,Apr/May,14,2.00,82,82,ok
+Calliphora vomitoria,Owerri Municipal,Lagos Street,Jun/Jul,10,2.00,82,82,ok
+Calliphora vomitoria,Owerri Municipal,Lagos Street,Aug/Sep,10,2.00,82,82,ok
+Calliphora vomitoria,Owerri Municipal,Lagos Street,Oct/Nov,14,2.00,82,82,ok
+Calliphora vomitoria,Owerri Municipal,Lagos Street,Dec/Jan,15,2.00,82,82,ok
+Calliphora vomitoria,Owerri Municipal,Lagos Street,Feb/Mar,19,2.00,82,82,ok
+Calliphora vomitoria,Owerri Municipal,Alvan Shell Camp,Apr/May,8,1.00,48,48,ok
+Calliphora vomitoria,Owerri Municipal,Alvan Shell Camp,Jun/Jul,5,1.00,48,48,ok
+Calliphora vomitoria,Owerri Municipal,Alvan Shell Camp,Aug/Sep,7,2.00,48,48,ok
+Calliphora vomitoria,Owerri Municipal,Alvan Shell Camp,Oct/Nov,8,1.00,48,48,ok
+Calliphora vomitoria,Owerri Municipal,Alvan Shell Camp,Dec/Jan,9,1.00,48,48,ok
+Calliphora vomitoria,Owerri Municipal,Alvan Shell Camp,Feb/Mar,11,1.00,48,48,ok
+Calliphora vomitoria,Owerri West,Avu,Apr/May,14,2.00,83,83,ok
+Calliphora vomitoria,Owerri West,Avu,Jun/Jul,19,1.00,83,83,ok
+Calliphora vomitoria,Owerri West,Avu,Aug/Sep,11,1.00,83,83,ok
+Calliphora vomitoria,Owerri West,Avu,Oct/Nov,16,2.00,83,83,ok
+Calliphora vomitoria,Owerri West,Avu,Dec/Jan,15,1.00,83,83,ok
+Calliphora vomitoria,Owerri West,Avu,Feb/Mar,18,2.00,83,83,ok
+Calliphora vomitoria,Owerri West,Nekede,Apr/May,26,2.00,146,146,ok
+Calliphora vomitoria,Owerri West,Nekede,Jun/Jul,20,2.00,146,146,ok
+Calliphora vomitoria,Owerri West,Nekede,Aug/Sep,18,1.00,146,146,ok
+Calliphora vomitoria,Owerri West,Nekede,Oct/Nov,24,2.00,146,146,ok
+Calliphora vomitoria,Owerri West,Nekede,Dec/Jan,30,2.00,146,146,ok
+Calliphora vomitoria,Owerri West,Nekede,Feb/Mar,28,2.00,146,146,ok
+Calliphora vomitoria,Owerri West,Ihiagwa,Apr/May,13,1.00,76,76,ok
+Calliphora vomitoria,Owerri West,Ihiagwa,Jun/Jul,10,1.00,76,76,ok
+Calliphora vomitoria,Owerri West,Ihiagwa,Aug/Sep,11,0.00,76,76,ok
+Calliphora vomitoria,Owerri West,Ihiagwa,Oct/Nov,12,1.00,76,76,ok
+Calliphora vomitoria,Owerri West,Ihiagwa,Dec/Jan,15,1.00,76,76,ok
+Calliphora vomitoria,Owerri West,Ihiagwa,Feb/Mar,15,2.00,76,76,ok
+Calliphora vomitoria,Owerri North,Orji,Apr/May,10,0.00,75,75,ok
+Calliphora vomitoria,Owerri North,Orji,Jun/Jul,6,0.00,75,75,ok
+Calliphora vomitoria,Owerri North,Orji,Aug/Sep,11,1.00,75,75,ok
+Calliphora vomitoria,Owerri North,Orji,Oct/Nov,16,2.00,75,75,ok
+Calliphora vomitoria,Owerri North,Orji,Dec/Jan,18,1.00,75,75,ok
+Calliphora vomitoria,Owerri North,Orji,Feb/Mar,14,2.00,75,75,ok
+Calliphora vomitoria,Owerri North,Naze,Apr/May,12,2.00,102,102,ok
+Calliphora vomitoria,Owerri North,Naze,Jun/Jul,10,2.00,102,102,ok
+Calliphora vomitoria,Owerri North,Naze,Aug/Sep,16,2.00,102,102,ok
+Calliphora vomitoria,Owerri North,Naze,Oct/Nov,25,3.00,102,102,ok
+Calliphora vomitoria,Owerri North,Naze,Dec/Jan,20,2.00,102,102,ok
+Calliphora vomitoria,Owerri North,Naze,Feb/Mar,19,2.00,102,102,ok
+Calliphora vomitoria,Owerri North,Agbala,Apr/May,8,1.00,68,68,ok
+Calliphora vomitoria,Owerri North,Agbala,Jun/Jul,5,0.00,68,68,ok
+Calliphora vomitoria,Owerri North,Agbala,Aug/Sep,10,1.00,68,68,ok
+Calliphora vomitoria,Owerri North,Agbala,Oct/Nov,10,0.00,68,68,ok
+Calliphora vomitoria,Owerri North,Agbala,Dec/Jan,21,1.00,68,68,ok
+Calliphora vomitoria,Owerri North,Agbala,Feb/Mar,14,1.00,68,68,ok
+Chrysomya rufifacies,Owerri Municipal,Umezuruike Street,Apr/May,7,0.00,45,45,ok
+Chrysomya rufifacies,Owerri Municipal,Umezuruike Street,Jun/Jul,5,0.00,45,45,ok
+Chrysomya rufifacies,Owerri Municipal,Umezuruike Street,Aug/Sep,5,0.00,45,45,ok
+Chrysomya rufifacies,Owerri Municipal,Umezuruike Street,Oct/Nov,6,1.00,45,45,ok
+Chrysomya rufifacies,Owerri Municipal,Umezuruike Street,Dec/Jan,10,2.00,45,45,ok
+Chrysomya rufifacies,Owerri Municipal,Umezuruike Street,Feb/Mar,12,2.00,45,45,ok
+Chrysomya rufifacies,Owerri Municipal,Lagos Street,Apr/May,23,2.00,122,122,ok
+Chrysomya rufifacies,Owerri Municipal,Lagos Street,Jun/Jul,12,2.00,122,122,ok
+Chrysomya rufifacies,Owerri Municipal,Lagos Street,Aug/Sep,17,2.00,122,122,ok
+Chrysomya rufifacies,Owerri Municipal,Lagos Street,Oct/Nov,22,2.00,122,122,ok
+Chrysomya rufifacies,Owerri Municipal,Lagos Street,Dec/Jan,21,2.00,122,122,ok
+Chrysomya rufifacies,Owerri Municipal,Lagos Street,Feb/Mar,27,2.00,122,122,ok
+Chrysomya rufifacies,Owerri Municipal,Alvan Shell Camp,Apr/May,7,0.00,38,38,ok
+Chrysomya rufifacies,Owerri Municipal,Alvan Shell Camp,Jun/Jul,4,0.00,38,38,ok
+Chrysomya rufifacies,Owerri Municipal,Alvan Shell Camp,Aug/Sep,6,1.00,38,38,ok
+Chrysomya rufifacies,Owerri Municipal,Alvan Shell Camp,Oct/Nov,6,1.00,38,38,ok
+Chrysomya rufifacies,Owerri Municipal,Alvan Shell Camp,Dec/Jan,6,1.00,38,38,ok
+Chrysomya rufifacies,Owerri Municipal,Alvan Shell Camp,Feb/Mar,9,1.00,38,38,ok
+Chrysomya rufifacies,Owerri West,Avu,Apr/May,18,1.00,120,120,ok
+Chrysomya rufifacies,Owerri West,Avu,Jun/Jul,22,2.00,120,120,ok
+Chrysomya rufifacies,Owerri West,Avu,Aug/Sep,16,1.00,120,120,ok
+Chrysomya rufifacies,Owerri West,Avu,Oct/Nov,20,1.00,120,120,ok
+Chrysomya rufifacies,Owerri West,Avu,Dec/Jan,24,2.00,120,120,ok
+Chrysomya rufifacies,Owerri West,Avu,Feb/Mar,20,1.00,120,120,ok
+Chrysomya rufifacies,Owerri West,Nekede,Apr/May,36,2.00,133,233,total_mismatch
+Chrysomya rufifacies,Owerri West,Nekede,Jun/Jul,29,2.00,133,233,total_mismatch
+Chrysomya rufifacies,Owerri West,Nekede,Aug/Sep,30,2.00,133,233,total_mismatch
+Chrysomya rufifacies,Owerri West,Nekede,Oct/Nov,47,3.00,133,233,total_mismatch
+Chrysomya rufifacies,Owerri West,Nekede,Dec/Jan,42,5.00,133,233,total_mismatch
+Chrysomya rufifacies,Owerri West,Nekede,Feb/Mar,49,2.00,133,233,total_mismatch
+Chrysomya rufifacies,Owerri West,Ihiagwa,Apr/May,19,1.00,132,132,ok
+Chrysomya rufifacies,Owerri West,Ihiagwa,Jun/Jul,17,2.00,132,132,ok
+Chrysomya rufifacies,Owerri West,Ihiagwa,Aug/Sep,19,2.00,132,132,ok
+Chrysomya rufifacies,Owerri West,Ihiagwa,Oct/Nov,23,2.00,132,132,ok
+Chrysomya rufifacies,Owerri West,Ihiagwa,Dec/Jan,25,2.00,132,132,ok
+Chrysomya rufifacies,Owerri West,Ihiagwa,Feb/Mar,29,2.00,132,132,ok
+Chrysomya megacephala,Owerri West,Avu,Apr/May,11,1.00,72,72,ok
+Chrysomya megacephala,Owerri West,Avu,Jun/Jul,11,1.00,72,72,ok
+Chrysomya megacephala,Owerri West,Avu,Aug/Sep,15,2.00,72,72,ok
+Chrysomya megacephala,Owerri West,Avu,Oct/Nov,12,2.00,72,72,ok
+Chrysomya megacephala,Owerri West,Avu,Dec/Jan,13,1.00,72,72,ok
+Chrysomya megacephala,Owerri West,Avu,Feb/Mar,10,1.00,72,72,ok
+Chrysomya megacephala,Owerri West,Nekede,Apr/May,14,1.00,85,85,ok
+Chrysomya megacephala,Owerri West,Nekede,Jun/Jul,12,1.00,85,85,ok
+Chrysomya megacephala,Owerri West,Nekede,Aug/Sep,10,1.00,85,85,ok
+Chrysomya megacephala,Owerri West,Nekede,Oct/Nov,16,1.00,85,85,ok
+Chrysomya megacephala,Owerri West,Nekede,Dec/Jan,19,2.00,85,85,ok
+Chrysomya megacephala,Owerri West,Nekede,Feb/Mar,14,2.00,85,85,ok
+Chrysomya megacephala,Owerri West,Ihiagwa,Apr/May,10,0.00,60,60,ok
+Chrysomya megacephala,Owerri West,Ihiagwa,Jun/Jul,3,0.00,60,60,ok
+Chrysomya megacephala,Owerri West,Ihiagwa,Aug/Sep,9,2.00,60,60,ok
+Chrysomya megacephala,Owerri West,Ihiagwa,Oct/Nov,8,1.00,60,60,ok
+Chrysomya megacephala,Owerri West,Ihiagwa,Dec/Jan,16,1.00,60,60,ok
+Chrysomya megacephala,Owerri West,Ihiagwa,Feb/Mar,14,1.00,60,60,ok
+Chrysomya megacephala,Owerri North,Orji,Apr/May,16,1.00,95,95,ok
+Chrysomya megacephala,Owerri North,Orji,Jun/Jul,10,1.00,95,95,ok
+Chrysomya megacephala,Owerri North,Orji,Aug/Sep,12,1.00,95,95,ok
+Chrysomya megacephala,Owerri North,Orji,Oct/Nov,12,1.00,95,95,ok
+Chrysomya megacephala,Owerri North,Orji,Dec/Jan,20,1.00,95,95,ok
+Chrysomya megacephala,Owerri North,Orji,Feb/Mar,25,2.00,95,95,ok
+Chrysomya megacephala,Owerri North,Naze,Apr/May,30,2.00,142,142,ok
+Chrysomya megacephala,Owerri North,Naze,Jun/Jul,12,2.00,142,142,ok
+Chrysomya megacephala,Owerri North,Naze,Aug/Sep,19,2.00,142,142,ok
+Chrysomya megacephala,Owerri North,Naze,Oct/Nov,19,2.00,142,142,ok
+Chrysomya megacephala,Owerri North,Naze,Dec/Jan,24,2.00,142,142,ok
+Chrysomya megacephala,Owerri North,Naze,Feb/Mar,38,4.00,142,142,ok
+Chrysomya megacephala,Owerri North,Agbala,Apr/May,7,0.00,58,58,ok
+Chrysomya megacephala,Owerri North,Agbala,Jun/Jul,5,0.00,58,58,ok
+Chrysomya megacephala,Owerri North,Agbala,Aug/Sep,7,0.00,58,58,ok
+Chrysomya megacephala,Owerri North,Agbala,Oct/Nov,14,1.00,58,58,ok
+Chrysomya megacephala,Owerri North,Agbala,Dec/Jan,17,1.00,58,58,ok
+Chrysomya megacephala,Owerri North,Agbala,Feb/Mar,8,1.00,58,58,ok
+Periplaneta americana,Owerri Municipal,Umezuruike Street,Apr/May,18,1.00,111,111,ok
+Periplaneta americana,Owerri Municipal,Umezuruike Street,Jun/Jul,16,1.00,111,111,ok
+Periplaneta americana,Owerri Municipal,Umezuruike Street,Aug/Sep,18,1.00,111,111,ok
+Periplaneta americana,Owerri Municipal,Umezuruike Street,Oct/Nov,21,1.00,111,111,ok
+Periplaneta americana,Owerri Municipal,Umezuruike Street,Dec/Jan,19,2.00,111,111,ok
+Periplaneta americana,Owerri Municipal,Umezuruike Street,Feb/Mar,19,1.00,111,111,ok
+Periplaneta americana,Owerri Municipal,Lagos Street,Apr/May,30,2.00,187,187,ok
+Periplaneta americana,Owerri Municipal,Lagos Street,Jun/Jul,28,2.00,187,187,ok
+Periplaneta americana,Owerri Municipal,Lagos Street,Aug/Sep,30,3.00,187,187,ok
+Periplaneta americana,Owerri Municipal,Lagos Street,Oct/Nov,33,2.00,187,187,ok
+Periplaneta americana,Owerri Municipal,Lagos Street,Dec/Jan,35,3.00,187,187,ok
+Periplaneta americana,Owerri Municipal,Lagos Street,Feb/Mar,31,2.00,187,187,ok
+Periplaneta americana,Owerri Municipal,Alvan Shell Camp,Apr/May,14,1.00,85,85,ok
+Periplaneta americana,Owerri Municipal,Alvan Shell Camp,Jun/Jul,11,0.00,85,85,ok
+Periplaneta americana,Owerri Municipal,Alvan Shell Camp,Aug/Sep,11,1.00,85,85,ok
+Periplaneta americana,Owerri Municipal,Alvan Shell Camp,Oct/Nov,17,1.00,85,85,ok
+Periplaneta americana,Owerri Municipal,Alvan Shell Camp,Dec/Jan,20,1.00,85,85,ok
+Periplaneta americana,Owerri Municipal,Alvan Shell Camp,Feb/Mar,12,1.00,85,85,ok
+Periplaneta americana,Owerri West,Avu,Apr/May,13,1.00,85,85,ok
+Periplaneta americana,Owerri West,Avu,Jun/Jul,10,1.00,85,85,ok
+Periplaneta americana,Owerri West,Avu,Aug/Sep,14,1.00,85,85,ok
+Periplaneta americana,Owerri West,Avu,Oct/Nov,14,1.00,85,85,ok
+Periplaneta americana,Owerri West,Avu,Dec/Jan,16,3.00,85,85,ok
+Periplaneta americana,Owerri West,Avu,Feb/Mar,18,1.00,85,85,ok
+Periplaneta americana,Owerri West,Nekede,Apr/May,26,2.00,173,173,ok
+Periplaneta americana,Owerri West,Nekede,Jun/Jul,22,2.00,173,173,ok
+Periplaneta americana,Owerri West,Nekede,Aug/Sep,28,2.00,173,173,ok
+Periplaneta americana,Owerri West,Nekede,Oct/Nov,30,5.00,173,173,ok
+Periplaneta americana,Owerri West,Nekede,Dec/Jan,35,4.00,173,173,ok
+Periplaneta americana,Owerri West,Nekede,Feb/Mar,32,4.00,173,173,ok
+Periplaneta americana,Owerri West,Ihiagwa,Apr/May,16,1.00,109,109,ok
+Periplaneta americana,Owerri West,Ihiagwa,Jun/Jul,12,1.00,109,109,ok
+Periplaneta americana,Owerri West,Ihiagwa,Aug/Sep,20,2.00,109,109,ok
+Periplaneta americana,Owerri West,Ihiagwa,Oct/Nov,18,2.00,109,109,ok
+Periplaneta americana,Owerri West,Ihiagwa,Dec/Jan,22,1.00,109,109,ok
+Periplaneta americana,Owerri West,Ihiagwa,Feb/Mar,21,2.00,109,109,ok
+Periplaneta americana,Owerri North,Orji,Apr/May,18,2.00,128,128,ok
+Periplaneta americana,Owerri North,Orji,Jun/Jul,12,1.00,128,128,ok
+Periplaneta americana,Owerri North,Orji,Aug/Sep,19,2.00,128,128,ok
+Periplaneta americana,Owerri North,Orji,Oct/Nov,24,2.00,128,128,ok
+Periplaneta americana,Owerri North,Orji,Dec/Jan,30,5.00,128,128,ok
+Periplaneta americana,Owerri North,Orji,Feb/Mar,25,3.00,128,128,ok
+Periplaneta americana,Owerri North,Naze,Apr/May,17,1.00,115,115,ok
+Periplaneta americana,Owerri North,Naze,Jun/Jul,13,1.00,115,115,ok
+Periplaneta americana,Owerri North,Naze,Aug/Sep,17,1.00,115,115,ok
+Periplaneta americana,Owerri North,Naze,Oct/Nov,25,2.00,115,115,ok
+Periplaneta americana,Owerri North,Naze,Dec/Jan,24,1.00,115,115,ok
+Periplaneta americana,Owerri North,Naze,Feb/Mar,19,1.00,115,115,ok
+Periplaneta americana,Owerri North,Agbala,Apr/May,13,1.00,95,95,ok
+Periplaneta americana,Owerri North,Agbala,Jun/Jul,10,0.00,95,95,ok
+Periplaneta americana,Owerri North,Agbala,Aug/Sep,15,1.00,95,95,ok
+Periplaneta americana,Owerri North,Agbala,Oct/Nov,16,1.00,95,95,ok
+Periplaneta americana,Owerri North,Agbala,Dec/Jan,22,2.00,95,95,ok
+Periplaneta americana,Owerri North,Agbala,Feb/Mar,19,1.00,95,95,ok
+Supella longipalpa,Owerri Municipal,Umezuruike Street,Apr/May,5,1.00,27,27,ok
+Supella longipalpa,Owerri Municipal,Umezuruike Street,Jun/Jul,4,1.00,27,27,ok
+Supella longipalpa,Owerri Municipal,Umezuruike Street,Aug/Sep,1,0.00,27,27,ok
+Supella longipalpa,Owerri Municipal,Umezuruike Street,Oct/Nov,4,1.00,27,27,ok
+Supella longipalpa,Owerri Municipal,Umezuruike Street,Dec/Jan,8,1.00,27,27,ok
+Supella longipalpa,Owerri Municipal,Umezuruike Street,Feb/Mar,5,1.00,27,27,ok
+Supella longipalpa,Owerri Municipal,Lagos Street,Apr/May,3,0.00,21,21,ok
+Supella longipalpa,Owerri Municipal,Lagos Street,Jun/Jul,1,0.00,21,21,ok
+Supella longipalpa,Owerri Municipal,Lagos Street,Aug/Sep,1,0.00,21,21,ok
+Supella longipalpa,Owerri Municipal,Lagos Street,Oct/Nov,3,0.00,21,21,ok
+Supella longipalpa,Owerri Municipal,Lagos Street,Dec/Jan,7,1.00,21,21,ok
+Supella longipalpa,Owerri Municipal,Lagos Street,Feb/Mar,6,1.00,21,21,ok
+Supella longipalpa,Owerri Municipal,Alvan Shell Camp,Apr/May,2,0.00,8,8,ok
+Supella longipalpa,Owerri Municipal,Alvan Shell Camp,Jun/Jul,0,0.00,8,8,ok
+Supella longipalpa,Owerri Municipal,Alvan Shell Camp,Aug/Sep,0,0.00,8,8,ok
+Supella longipalpa,Owerri Municipal,Alvan Shell Camp,Oct/Nov,3,1.00,8,8,ok
+Supella longipalpa,Owerri Municipal,Alvan Shell Camp,Dec/Jan,1,0.00,8,8,ok
+Supella longipalpa,Owerri Municipal,Alvan Shell Camp,Feb/Mar,2,1.00,8,8,ok
+Blattella germanica,Owerri Municipal,Umezuruike Street,Apr/May,7,1.00,29,29,ok
+Blattella germanica,Owerri Municipal,Umezuruike Street,Jun/Jul,3,0.00,29,29,ok
+Blattella germanica,Owerri Municipal,Umezuruike Street,Aug/Sep,3,1.00,29,29,ok
+Blattella germanica,Owerri Municipal,Umezuruike Street,Oct/Nov,5,1.00,29,29,ok
+Blattella germanica,Owerri Municipal,Umezuruike Street,Dec/Jan,5,1.00,29,29,ok
+Blattella germanica,Owerri Municipal,Umezuruike Street,Feb/Mar,6,2.00,29,29,ok
+Blattella germanica,Owerri Municipal,Lagos Street,Apr/May,6,1.00,35,35,ok
+Blattella germanica,Owerri Municipal,Lagos Street,Jun/Jul,7,1.00,35,35,ok
+Blattella germanica,Owerri Municipal,Lagos Street,Aug/Sep,5,1.00,35,35,ok
+Blattella germanica,Owerri Municipal,Lagos Street,Oct/Nov,4,1.00,35,35,ok
+Blattella germanica,Owerri Municipal,Lagos Street,Dec/Jan,8,2.00,35,35,ok
+Blattella germanica,Owerri Municipal,Lagos Street,Feb/Mar,5,1.00,35,35,ok
+Blattella germanica,Owerri Municipal,Alvan Shell Camp,Apr/May,2,0.00,10,10,ok
+Blattella germanica,Owerri Municipal,Alvan Shell Camp,Jun/Jul,0,0.00,10,10,ok
+Blattella germanica,Owerri Municipal,Alvan Shell Camp,Aug/Sep,0,0.00,10,10,ok
+Blattella germanica,Owerri Municipal,Alvan Shell Camp,Oct/Nov,2,0.00,10,10,ok
+Blattella germanica,Owerri Municipal,Alvan Shell Camp,Dec/Jan,5,1.00,10,10,ok
+Blattella germanica,Owerri Municipal,Alvan Shell Camp,Feb/Mar,1,0.00,10,10,ok
+Blattella germanica,Owerri West,Avu,Apr/May,5,1.00,54,54,ok
+Blattella germanica,Owerri West,Avu,Jun/Jul,0,0.00,54,54,ok
+Blattella germanica,Owerri West,Avu,Aug/Sep,2,1.00,54,54,ok
+Blattella germanica,Owerri West,Avu,Oct/Nov,15,2.00,54,54,ok
+Blattella germanica,Owerri West,Avu,Dec/Jan,21,3.00,54,54,ok
+Blattella germanica,Owerri West,Avu,Feb/Mar,11,2.00,54,54,ok
+Blattella germanica,Owerri West,Nekede,Apr/May,4,0.00,38,38,ok
+Blattella germanica,Owerri West,Nekede,Jun/Jul,4,1.00,38,38,ok
+Blattella germanica,Owerri West,Nekede,Aug/Sep,6,1.00,38,38,ok
+Blattella germanica,Owerri West,Nekede,Oct/Nov,12,1.00,38,38,ok
+Blattella germanica,Owerri West,Nekede,Dec/Jan,5,1.00,38,38,ok
+Blattella germanica,Owerri West,Nekede,Feb/Mar,7,1.00,38,38,ok
+Blattella germanica,Owerri West,Ihiagwa,Apr/May,8,1.00,2,26,total_mismatch
+Blattella germanica,Owerri West,Ihiagwa,Jun/Jul,2,0.00,2,26,total_mismatch
+Blattella germanica,Owerri West,Ihiagwa,Aug/Sep,2,0.00,2,26,total_mismatch
+Blattella germanica,Owerri West,Ihiagwa,Oct/Nov,6,1.00,2,26,total_mismatch
+Blattella germanica,Owerri West,Ihiagwa,Dec/Jan,4,0.00,2,26,total_mismatch
+Blattella germanica,Owerri West,Ihiagwa,Feb/Mar,4,0.00,2,26,total_mismatch
+Blattella germanica,Owerri North,Orji,Apr/May,8,2.00,65,65,ok
+Blattella germanica,Owerri North,Orji,Jun/Jul,7,1.00,65,65,ok
+Blattella germanica,Owerri North,Orji,Aug/Sep,10,1.00,65,65,ok
+Blattella germanica,Owerri North,Orji,Oct/Nov,12,1.00,65,65,ok
+Blattella germanica,Owerri North,Orji,Dec/Jan,15,2.00,65,65,ok
+Blattella germanica,Owerri North,Orji,Feb/Mar,13,2.00,65,65,ok
+Blattella germanica,Owerri North,Naze,Apr/May,5,1.00,45,45,ok
+Blattella germanica,Owerri North,Naze,Jun/Jul,11,2.00,45,45,ok
+Blattella germanica,Owerri North,Naze,Aug/Sep,1,0.00,45,45,ok
+Blattella germanica,Owerri North,Naze,Oct/Nov,15,1.00,45,45,ok
+Blattella germanica,Owerri North,Naze,Dec/Jan,8,1.00,45,45,ok
+Blattella germanica,Owerri North,Naze,Feb/Mar,5,1.00,45,45,ok
+Blattella germanica,Owerri North,Agbala,Apr/May,2,0.00,16,16,ok
+Blattella germanica,Owerri North,Agbala,Jun/Jul,0,0.00,16,16,ok
+Blattella germanica,Owerri North,Agbala,Aug/Sep,0,0.00,16,16,ok
+Blattella germanica,Owerri North,Agbala,Oct/Nov,4,0.00,16,16,ok
+Blattella germanica,Owerri North,Agbala,Dec/Jan,6,1.00,16,16,ok
+Blattella germanica,Owerri North,Agbala,Feb/Mar,4,0.00,16,16,ok
+Anopheles gambiae complex,Owerri Municipal,Umezuruike Street,Apr/May,9,1.00,44,44,ok
+Anopheles gambiae complex,Owerri Municipal,Umezuruike Street,Jun/Jul,0,0.00,44,44,ok
+Anopheles gambiae complex,Owerri Municipal,Umezuruike Street,Aug/Sep,2,0.00,44,44,ok
+Anopheles gambiae complex,Owerri Municipal,Umezuruike Street,Oct/Nov,13,0.00,44,44,ok
+Anopheles gambiae complex,Owerri Municipal,Umezuruike Street,Dec/Jan,12,1.00,44,44,ok
+Anopheles gambiae complex,Owerri Municipal,Umezuruike Street,Feb/Mar,8,1.00,44,44,ok
+Anopheles gambiae complex,Owerri Municipal,Lagos Street,Apr/May,14,2.00,102,102,ok
+Anopheles gambiae complex,Owerri Municipal,Lagos Street,Jun/Jul,11,1.00,102,102,ok
+Anopheles gambiae complex,Owerri Municipal,Lagos Street,Aug/Sep,15,2.00,102,102,ok
+Anopheles gambiae complex,Owerri Municipal,Lagos Street,Oct/Nov,18,1.00,102,102,ok
+Anopheles gambiae complex,Owerri Municipal,Lagos Street,Dec/Jan,19,2.00,102,102,ok
+Anopheles gambiae complex,Owerri Municipal,Lagos Street,Feb/Mar,25,3.00,102,102,ok
+Anopheles gambiae complex,Owerri Municipal,Alvan Shell Camp,Apr/May,11,1.00,80,80,ok
+Anopheles gambiae complex,Owerri Municipal,Alvan Shell Camp,Jun/Jul,10,1.00,80,80,ok
+Anopheles gambiae complex,Owerri Municipal,Alvan Shell Camp,Aug/Sep,10,1.00,80,80,ok
+Anopheles gambiae complex,Owerri Municipal,Alvan Shell Camp,Oct/Nov,21,2.00,80,80,ok
+Anopheles gambiae complex,Owerri Municipal,Alvan Shell Camp,Dec/Jan,18,1.00,80,80,ok
+Anopheles gambiae complex,Owerri Municipal,Alvan Shell Camp,Feb/Mar,10,1.00,80,80,ok
+Anopheles gambiae complex,Owerri West,Avu,Apr/May,7,1.00,64,64,ok
+Anopheles gambiae complex,Owerri West,Avu,Jun/Jul,4,1.00,64,64,ok
+Anopheles gambiae complex,Owerri West,Avu,Aug/Sep,10,1.00,64,64,ok
+Anopheles gambiae complex,Owerri West,Avu,Oct/Nov,14,1.00,64,64,ok
+Anopheles gambiae complex,Owerri West,Avu,Dec/Jan,17,2.00,64,64,ok
+Anopheles gambiae complex,Owerri West,Avu,Feb/Mar,12,1.00,64,64,ok
+Anopheles gambiae complex,Owerri West,Nekede,Apr/May,9,1.00,74,74,ok
+Anopheles gambiae complex,Owerri West,Nekede,Jun/Jul,6,1.00,74,74,ok
+Anopheles gambiae complex,Owerri West,Nekede,Aug/Sep,12,1.00,74,74,ok
+Anopheles gambiae complex,Owerri West,Nekede,Oct/Nov,16,2.00,74,74,ok
+Anopheles gambiae complex,Owerri West,Nekede,Dec/Jan,17,1.00,74,74,ok
+Anopheles gambiae complex,Owerri West,Nekede,Feb/Mar,14,1.00,74,74,ok
+Anopheles gambiae complex,Owerri West,Ihiagwa,Apr/May,4,0.00,40,40,ok
+Anopheles gambiae complex,Owerri West,Ihiagwa,Jun/Jul,0,0.00,40,40,ok
+Anopheles gambiae complex,Owerri West,Ihiagwa,Aug/Sep,4,0.00,40,40,ok
+Anopheles gambiae complex,Owerri West,Ihiagwa,Oct/Nov,13,0.00,40,40,ok
+Anopheles gambiae complex,Owerri West,Ihiagwa,Dec/Jan,9,1.00,40,40,ok
+Anopheles gambiae complex,Owerri West,Ihiagwa,Feb/Mar,10,0.00,40,40,ok
+Anopheles gambiae complex,Owerri North,Orji,Apr/May,5,1.00,38,38,ok
+Anopheles gambiae complex,Owerri North,Orji,Jun/Jul,4,1.00,38,38,ok
+Anopheles gambiae complex,Owerri North,Orji,Aug/Sep,7,1.00,38,38,ok
+Anopheles gambiae complex,Owerri North,Orji,Oct/Nov,8,1.00,38,38,ok
+Anopheles gambiae complex,Owerri North,Orji,Dec/Jan,8,1.00,38,38,ok
+Anopheles gambiae complex,Owerri North,Orji,Feb/Mar,6,1.00,38,38,ok
+Anopheles gambiae complex,Owerri North,Naze,Apr/May,3,0.00,21,21,ok
+Anopheles gambiae complex,Owerri North,Naze,Jun/Jul,2,0.00,21,21,ok
+Anopheles gambiae complex,Owerri North,Naze,Aug/Sep,3,0.00,21,21,ok
+Anopheles gambiae complex,Owerri North,Naze,Oct/Nov,6,1.00,21,21,ok
+Anopheles gambiae complex,Owerri North,Naze,Dec/Jan,4,0.00,21,21,ok
+Anopheles gambiae complex,Owerri North,Naze,Feb/Mar,3,0.00,21,21,ok
+Anopheles gambiae complex,Owerri North,Agbala,Apr/May,2,0.00,13,13,ok
+Anopheles gambiae complex,Owerri North,Agbala,Jun/Jul,0,0.00,13,13,ok
+Anopheles gambiae complex,Owerri North,Agbala,Aug/Sep,0,0.00,13,13,ok
+Anopheles gambiae complex,Owerri North,Agbala,Oct/Nov,4,0.00,13,13,ok
+Anopheles gambiae complex,Owerri North,Agbala,Dec/Jan,5,1.00,13,13,ok
+Anopheles gambiae complex,Owerri North,Agbala,Feb/Mar,2,0.00,13,13,ok
+Culex quinquefasciatus,Owerri Municipal,Umezuruike Street,Apr/May,4,0.00,34,34,ok
+Culex quinquefasciatus,Owerri Municipal,Umezuruike Street,Jun/Jul,3,0.00,34,34,ok
+Culex quinquefasciatus,Owerri Municipal,Umezuruike Street,Aug/Sep,7,1.00,34,34,ok
+Culex quinquefasciatus,Owerri Municipal,Umezuruike Street,Oct/Nov,7,1.00,34,34,ok
+Culex quinquefasciatus,Owerri Municipal,Umezuruike Street,Dec/Jan,5,0.00,34,34,ok
+Culex quinquefasciatus,Owerri Municipal,Umezuruike Street,Feb/Mar,8,1.00,34,34,ok
+Culex quinquefasciatus,Owerri Municipal,Lagos Street,Apr/May,9,1.00,62,62,ok
+Culex quinquefasciatus,Owerri Municipal,Lagos Street,Jun/Jul,7,1.00,62,62,ok
+Culex quinquefasciatus,Owerri Municipal,Lagos Street,Aug/Sep,10,2.00,62,62,ok
+Culex quinquefasciatus,Owerri Municipal,Lagos Street,Oct/Nov,14,2.00,62,62,ok
+Culex quinquefasciatus,Owerri Municipal,Lagos Street,Dec/Jan,10,2.00,62,62,ok
+Culex quinquefasciatus,Owerri Municipal,Lagos Street,Feb/Mar,12,2.00,62,62,ok
+Culex quinquefasciatus,Owerri Municipal,Alvan Shell Camp,Apr/May,7,1.00,52,52,ok
+Culex quinquefasciatus,Owerri Municipal,Alvan Shell Camp,Jun/Jul,5,1.00,52,52,ok
+Culex quinquefasciatus,Owerri Municipal,Alvan Shell Camp,Aug/Sep,8,1.00,52,52,ok
+Culex quinquefasciatus,Owerri Municipal,Alvan Shell Camp,Oct/Nov,12,2.00,52,52,ok
+Culex quinquefasciatus,Owerri Municipal,Alvan Shell Camp,Dec/Jan,8,1.00,52,52,ok
+Culex quinquefasciatus,Owerri Municipal,Alvan Shell Camp,Feb/Mar,12,2.00,52,52,ok
+Culex quinquefasciatus,Owerri West,Avu,Apr/May,3,0.00,28,28,ok
+Culex quinquefasciatus,Owerri West,Avu,Jun/Jul,3,0.00,28,28,ok
+Culex quinquefasciatus,Owerri West,Avu,Aug/Sep,6,1.00,28,28,ok
+Culex quinquefasciatus,Owerri West,Avu,Oct/Nov,4,0.00,28,28,ok
+Culex quinquefasciatus,Owerri West,Avu,Dec/Jan,5,1.00,28,28,ok
+Culex quinquefasciatus,Owerri West,Avu,Feb/Mar,7,1.00,28,28,ok
+Culex quinquefasciatus,Owerri West,Nekede,Apr/May,5,1.00,42,42,ok
+Culex quinquefasciatus,Owerri West,Nekede,Jun/Jul,3,1.00,42,42,ok
+Culex quinquefasciatus,Owerri West,Nekede,Aug/Sep,6,1.00,42,42,ok
+Culex quinquefasciatus,Owerri West,Nekede,Oct/Nov,12,1.00,42,42,ok
+Culex quinquefasciatus,Owerri West,Nekede,Dec/Jan,8,1.00,42,42,ok
+Culex quinquefasciatus,Owerri West,Nekede,Feb/Mar,8,1.00,42,42,ok
+Culex quinquefasciatus,Owerri West,Ihiagwa,Apr/May,0,0.00,12,12,ok
+Culex quinquefasciatus,Owerri West,Ihiagwa,Jun/Jul,0,0.00,12,12,ok
+Culex quinquefasciatus,Owerri West,Ihiagwa,Aug/Sep,0,0.00,12,12,ok
+Culex quinquefasciatus,Owerri West,Ihiagwa,Oct/Nov,4,0.00,12,12,ok
+Culex quinquefasciatus,Owerri West,Ihiagwa,Dec/Jan,5,1.00,12,12,ok
+Culex quinquefasciatus,Owerri West,Ihiagwa,Feb/Mar,3,0.00,12,12,ok
+Culex quinquefasciatus,Owerri North,Orji,Apr/May,6,1.00,60,60,ok
+Culex quinquefasciatus,Owerri North,Orji,Jun/Jul,8,1.00,60,60,ok
+Culex quinquefasciatus,Owerri North,Orji,Aug/Sep,10,2.00,60,60,ok
+Culex quinquefasciatus,Owerri North,Orji,Oct/Nov,12,2.00,60,60,ok
+Culex quinquefasciatus,Owerri North,Orji,Dec/Jan,14,1.00,60,60,ok
+Culex quinquefasciatus,Owerri North,Orji,Feb/Mar,10,1.00,60,60,ok
+Culex quinquefasciatus,Owerri North,Naze,Apr/May,6,1.00,58,58,ok
+Culex quinquefasciatus,Owerri North,Naze,Jun/Jul,6,1.00,58,58,ok
+Culex quinquefasciatus,Owerri North,Naze,Aug/Sep,10,1.00,58,58,ok
+Culex quinquefasciatus,Owerri North,Naze,Oct/Nov,10,1.00,58,58,ok
+Culex quinquefasciatus,Owerri North,Naze,Dec/Jan,14,2.00,58,58,ok
+Culex quinquefasciatus,Owerri North,Naze,Feb/Mar,12,1.00,58,58,ok
+Culex quinquefasciatus,Owerri North,Agbala,Apr/May,2,0.00,19,19,ok
+Culex quinquefasciatus,Owerri North,Agbala,Jun/Jul,0,0.00,19,19,ok
+Culex quinquefasciatus,Owerri North,Agbala,Aug/Sep,0,0.00,19,19,ok
+Culex quinquefasciatus,Owerri North,Agbala,Oct/Nov,7,1.00,19,19,ok
+Culex quinquefasciatus,Owerri North,Agbala,Dec/Jan,8,1.00,19,19,ok
+Culex quinquefasciatus,Owerri North,Agbala,Feb/Mar,2,0.00,19,19,ok
+Aedes aegypti,Owerri Municipal,Umezuruike Street,Apr/May,5,0.00,22,22,ok
+Aedes aegypti,Owerri Municipal,Umezuruike Street,Jun/Jul,2,0.00,22,22,ok
+Aedes aegypti,Owerri Municipal,Umezuruike Street,Aug/Sep,4,1.00,22,22,ok
+Aedes aegypti,Owerri Municipal,Umezuruike Street,Oct/Nov,3,0.00,22,22,ok
+Aedes aegypti,Owerri Municipal,Umezuruike Street,Dec/Jan,4,1.00,22,22,ok
+Aedes aegypti,Owerri Municipal,Umezuruike Street,Feb/Mar,4,0.00,22,22,ok
+Aedes aegypti,Owerri Municipal,Lagos Street,Apr/May,9,1.00,58,58,ok
+Aedes aegypti,Owerri Municipal,Lagos Street,Jun/Jul,10,1.00,58,58,ok
+Aedes aegypti,Owerri Municipal,Lagos Street,Aug/Sep,8,1.00,58,58,ok
+Aedes aegypti,Owerri Municipal,Lagos Street,Oct/Nov,9,2.00,58,58,ok
+Aedes aegypti,Owerri Municipal,Lagos Street,Dec/Jan,12,2.00,58,58,ok
+Aedes aegypti,Owerri Municipal,Lagos Street,Feb/Mar,10,1.00,58,58,ok
+Aedes aegypti,Owerri Municipal,Alvan Shell Camp,Apr/May,6,1.00,32,32,ok
+Aedes aegypti,Owerri Municipal,Alvan Shell Camp,Jun/Jul,0,0.00,32,32,ok
+Aedes aegypti,Owerri Municipal,Alvan Shell Camp,Aug/Sep,0,0.00,32,32,ok
+Aedes aegypti,Owerri Municipal,Alvan Shell Camp,Oct/Nov,10,1.00,32,32,ok
+Aedes aegypti,Owerri Municipal,Alvan Shell Camp,Dec/Jan,10,1.00,32,32,ok
+Aedes aegypti,Owerri Municipal,Alvan Shell Camp,Feb/Mar,6,1.00,32,32,ok
+Aedes aegypti,Owerri West,Avu,Apr/May,0,0.00,10,10,ok
+Aedes aegypti,Owerri West,Avu,Jun/Jul,0,0.00,10,10,ok
+Aedes aegypti,Owerri West,Avu,Aug/Sep,0,0.00,10,10,ok
+Aedes aegypti,Owerri West,Avu,Oct/Nov,3,0.00,10,10,ok
+Aedes aegypti,Owerri West,Avu,Dec/Jan,4,1.00,10,10,ok
+Aedes aegypti,Owerri West,Avu,Feb/Mar,3,0.00,10,10,ok
+Aedes aegypti,Owerri West,Nekede,Apr/May,5,1.00,30,30,ok
+Aedes aegypti,Owerri West,Nekede,Jun/Jul,4,1.00,30,30,ok
+Aedes aegypti,Owerri West,Nekede,Aug/Sep,3,1.00,30,30,ok
+Aedes aegypti,Owerri West,Nekede,Oct/Nov,4,1.00,30,30,ok
+Aedes aegypti,Owerri West,Nekede,Dec/Jan,9,2.00,30,30,ok
+Aedes aegypti,Owerri West,Nekede,Feb/Mar,5,2.00,30,30,ok
+Aedes aegypti,Owerri West,Ihiagwa,Apr/May,2,0.00,18,18,ok
+Aedes aegypti,Owerri West,Ihiagwa,Jun/Jul,0,0.00,18,18,ok
+Aedes aegypti,Owerri West,Ihiagwa,Aug/Sep,4,1.00,18,18,ok
+Aedes aegypti,Owerri West,Ihiagwa,Oct/Nov,4,1.00,18,18,ok
+Aedes aegypti,Owerri West,Ihiagwa,Dec/Jan,5,1.00,18,18,ok
+Aedes aegypti,Owerri West,Ihiagwa,Feb/Mar,3,1.00,18,18,ok
+Aedes aegypti,Owerri North,Orji,Apr/May,2,1.00,24,24,ok
+Aedes aegypti,Owerri North,Orji,Jun/Jul,0,0.00,24,24,ok
+Aedes aegypti,Owerri North,Orji,Aug/Sep,2,1.00,24,24,ok
+Aedes aegypti,Owerri North,Orji,Oct/Nov,6,1.00,24,24,ok
+Aedes aegypti,Owerri North,Orji,Dec/Jan,10,1.00,24,24,ok
+Aedes aegypti,Owerri North,Orji,Feb/Mar,4,1.00,24,24,ok
+Aedes aegypti,Owerri North,Naze,Apr/May,0,0.00,12,12,ok
+Aedes aegypti,Owerri North,Naze,Jun/Jul,0,0.00,12,12,ok
+Aedes aegypti,Owerri North,Naze,Aug/Sep,2,0.00,12,12,ok
+Aedes aegypti,Owerri North,Naze,Oct/Nov,3,1.00,12,12,ok
+Aedes aegypti,Owerri North,Naze,Dec/Jan,5,1.00,12,12,ok
+Aedes aegypti,Owerri North,Naze,Feb/Mar,2,0.00,12,12,ok
+Aedes aegypti,Owerri North,Agbala,Apr/May,0,0.00,4,4,ok
+Aedes aegypti,Owerri North,Agbala,Jun/Jul,0,0.00,4,4,ok
+Aedes aegypti,Owerri North,Agbala,Aug/Sep,0,0.00,4,4,ok
+Aedes aegypti,Owerri North,Agbala,Oct/Nov,2,0.00,4,4,ok
+Aedes aegypti,Owerri North,Agbala,Dec/Jan,2,0.00,4,4,ok
+Aedes aegypti,Owerri North,Agbala,Feb/Mar,0,0.00,4,4,ok

@@ -1,0 +1,7 @@
+period,mean_temp_c,mean_humidity_pct,total_rainfall_mm,rainy_days,total_abundance
+Apr/May,31.344,80.475,23.1,8,797
+Jun/Jul,30.754,78.213,291.55,46,586
+Aug/Sep,29.639,82.885,869.35,45,767
+Oct/Nov,30.387,82.387,28.12,25,1072
+Dec/Jan,32.049,74.738,89.82,9,1190
+Feb/Mar,32.097,69.538,121.86,6,1072
