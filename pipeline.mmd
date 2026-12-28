@@ -1,0 +1,58 @@
+%%{init: {
+  'theme': 'base',
+  'themeVariables': {
+    'fontFamily': 'Times New Roman, DejaVu Serif, serif',
+    'fontSize': '20px',
+    'fontWeight': 'bold',
+    'lineColor': '#000000'
+  },
+  'flowchart': {
+    'curve': 'linear',
+    'nodeSpacing': 50,
+    'rankSpacing': 60
+  }
+}}%%
+
+flowchart TD
+    subgraph Pipeline ["<b>ICT Pipeline Architecture</b><br/><i>Modular Python workflow (run_all.py orchestrates all stages)</i>"]
+        direction TB
+
+        %% Top Row
+        subgraph TopRow [" "]
+            direction LR
+            S1("<b>Input Data</b><br/><i>insect_abundance.csv<br/>weather_daily.csv<br/>hospital_monthly.csv</i>")
+            S2("<b>External APIs</b><br/><i>NASA POWER (REST)<br/>CHIRPS v3.0 (COG)</i>")
+            S3("<b>Alignment</b><br/><i>Sliding-window<br/>cross-correlation<br/>(-30 to +30 days)</i>")
+            S4("<b>Integration</b><br/><i>Period-block<br/>aggregation + merge</i>")
+
+            S1 ==> S2 ==> S3 ==> S4
+        end
+
+        %% Bottom Row
+        subgraph BottomRow [" "]
+            direction LR
+            S5("<b>Exploration</b><br/><i>Diversity indices<br/>Matrices<br/>Heatmaps</i>")
+            S6("<b>Modeling</b><br/><i>M0–M3<br/>Mixed-effects<br/>AIC/BIC</i>")
+            S7("<b>Visualization</b><br/><i>Figures 3–11<br/>Publication-ready<br/>300 dpi</i>")
+
+            S7 ==> S6 ==> S5
+        end
+
+        %% Vertical Connector matching script: Integration -> Visualization
+        S4 ==> S7
+    end
+
+    %% Styling to match your exact hex colors, black borders, and large bold text
+    classDef default font-size:20px,font-weight:bold,color:#000000,stroke:#000000,stroke-width:2px;
+    classDef invisible fill:none,stroke:none;
+
+    style Pipeline fill:#ffffff,stroke:#000000,stroke-width:2px,font-size:24px
+    class TopRow,BottomRow invisible
+
+    style S1 fill:#e8f4f8
+    style S2 fill:#fef4e8
+    style S3 fill:#e8f8e8
+    style S4 fill:#f4e8f8
+    style S5 fill:#f8e8e8
+    style S6 fill:#e8f0f8
+    style S7 fill:#f8f8e8

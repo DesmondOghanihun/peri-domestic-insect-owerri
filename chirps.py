@@ -1,3 +1,8 @@
+"""
+chirps.py
+Downloads CHIRPS v3.0 daily precipitation for Owerri, April 2025 – March 2026
+using rasterio COG range requests.
+"""
 import os
 import time
 import pandas as pd
@@ -5,16 +10,14 @@ import rasterio
 from rasterio.windows import Window
 from rasterio.transform import rowcol
 
-# Reduce unnecessary requests to CHC server
 os.environ["GDAL_DISABLE_READDIR_ON_OPEN"] = "EMPTY_DIR"
 os.environ["CPL_VSIL_CURL_ALLOWED_EXTENSIONS"] = ".tif,.cog"
 
 lat, lon = 5.48, 7.03
-dates = pd.date_range(start="2019-04-01", end="2020-03-31", freq="D")
+dates = pd.date_range(start="2025-04-01", end="2026-03-31", freq="D")  # CHANGED
 records = []
 
 for dt in dates:
-    # CHIRPS v3.0 final/rnl COG path (correct path per CHC)
     url = (
         f"https://data.chc.ucsb.edu/products/CHIRPS/v3.0/daily/final/rnl/cogs/"
         f"{dt.year}/chirps-v3.0.rnl.{dt.strftime('%Y.%m.%d')}.cog"
@@ -36,10 +39,9 @@ for dt in dates:
                 records.append({"date": dt.strftime("%Y-%m-%d"), "rainfall_mm": None})
                 print(f"Failed {dt.strftime('%Y-%m-%d')}: {e}")
     
-    # Comply with CHC fair use limit: ~1 request per second
     time.sleep(1)
 
 df_chirps = pd.DataFrame(records)
-df_chirps.to_csv("chirps_owerri_2019_2020.csv", index=False)
+df_chirps.to_csv("chirps_owerri_2025_2026.csv", index=False)
 print(df_chirps.head())
 print(f"Rows: {len(df_chirps)}")
